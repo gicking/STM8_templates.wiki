@@ -9,7 +9,7 @@ Where sensible, compatibility with Arduino has been kept. However, due to focus 
 * [Compatibility Notes](Compatibility Notes)
 * [Building Examples](Building Examples)
 * [Command Reference](Command Reference)
-* [To Do's / Ideas](ToDo Ideas)
+* [To Do's & Ideas](ToDo and Ideas)
 * [Legal Stuff](https://github.com/gicking/STM8_templates/blob/master/LICENSE)
 
 Have fun!
