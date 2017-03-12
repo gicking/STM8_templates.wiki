@@ -6,8 +6,8 @@ Where sensible, compatibility with Arduino has been kept. However, due to focus 
 
 ## Content
 * [Toolchain Installation](Toolchain Installation)
-* [Compatibility Notes](Compatibility Notes)
 * [Building Examples](Building Examples)
+* [Compatibility Notes](Compatibility Notes)
 * [Command Reference](Command Reference)
 * [To Do's & Ideas](ToDo and Ideas)
 * [Legal Stuff](Legal Stuff)
