@@ -6,10 +6,10 @@ Where sensible, compatibility with Arduino has been kept. However, due to focus 
 
 ## Content
 * [Toolchain Installation](Toolchain Installation)
-* Compatibility Notes
-* Building and Running Examples
-* Command Reference
-* Legal Stuff
+* [Compatibility Notes](Compatibility Notes)
+* [Building Examples](Building Examples)
+* [Command Reference](Command Reference)
+* [Legal Stuff](LICENSE)
 
 Have fun!
 Georg Icking-Konert
