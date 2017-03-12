@@ -1,7 +1,3 @@
-# Toolchain Installation
-
-***
-
   - if required, download and install [SDCC](http://sdcc.sourceforge.net/), Python and Gnu-Make. Add binaries to $(PATH)
   - for STM8 programming via SWIM debug interface
     - download [stm8flash](https://github.com/vdudouyt/stm8flash) source code
