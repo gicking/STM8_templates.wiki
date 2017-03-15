@@ -5,7 +5,7 @@ This repository provides "Arduino-like" C-libraries & -templates for the low-cos
 Where sensible, compatibility with Arduino has been kept. However, due to focus on easy porting to new STM8 boards and some new features, 100% Arduino-compatibility was not always achievable. If you seek this, please check out the [sduino project](https://github.com/tenbaht/sduino). 
 
 ## Content
-* xxx [Toolchain Installation](Toolchain Installation)
+* [Toolchain Installation](Toolchain Installation)
 * [Building Examples](Building Examples)
 * [Compatibility Notes](Compatibility Notes)
 * [Command Reference](Command Reference)
