@@ -11,19 +11,32 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
 - Feature Ideas
   - optional FIFO for all interfaces (UART, SPI,...) 
   - modbus RTU / ASCII Protokoll
-  - flash block operations (require specific code in RAM, how?)
   - SD card write/read via fatFS (put lib into separate folder!)
   - datalogger to STM8 P-flash (requires allocation of space in P-flash)
-  - datalogger to STM8 EEPROM
   - play wav from SD card via SPI & TIM1
+  - optional peripheral clock disable (save power)
+  - read/write P-flash (far address range?)
+  - read/write D-flash / EEPROM (with ring buffer?)
+  - read/write option bytes
+  - flash block operations (require specific code in RAM, how?)
+  - variable CPU clock (currently fix 16MHz)
+  - switching CPU between HSI, HSE and LSI clock
+  - measure LSI accuracy (see AWU module)
+  - clock security features...?
+  - dynamic CPU clock, depending on core load (see example)
+  - switching on/off peripheral clocks 
   - LIN master & slave
   - CAN interface
   - I2C master & slave
   - LCD support via I2C
   - 1-wire interface
   - SENT interface
-  - power saving: peripheral clocks, dynamic clock speed, depending on core load (see example)
-  - implement ISRs for all interrupt sources in each module
+  - optional attach() for all interrupt sources
   - max. complex example with everything...
   - muBoard specific project with full HW access (with e.g. defines)
   - check porting of (selected) Arduino libs
+  - Halt mode with AWU (power-saving)
+  - independent watchdog (on LSI) start/service/auto-start
+  - fast watchdog (on fCPU) start/service
+  - ADC...? Sequencer...?
+  - DMA delayed until STM8L
