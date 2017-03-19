@@ -3,9 +3,10 @@
     - download [stm8flash](https://github.com/vdudouyt/stm8flash) source code
     - install libusb-dev (e.g. `sudo apt-get install libusb-1.0-0-dev`)
     - make stm8flash and copy executable to `Tools`
-    - on Linux grant write access to ST-Link debugger by creating a file `/etc/udev/rules.d/99-stlinkv2.rules` with content  
+    - on Linux grant write access to ST-Link debugger by creating a file `/etc/udev/rules.d/99-stlink.rules` with content  
     `SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="3744", MODE="0666"`  
-    Note: since several versions of ST-Link exist, check the idProduct of your device via command `usb-devices`
+    `SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="3748", MODE="0666"`  
+    In case of problems check idProduct of your device via command `usb-devices`. 
   - for STM8 programming via serial bootloader
     - download [STM8 serial flasher](https://github.com/gicking/STM8_serial_flasher) source code
     - install Python module `pySerial`
