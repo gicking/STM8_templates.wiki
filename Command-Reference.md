@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Command Reference
 
 The STM8 Templates are based on C as implemented by [SDCC](http://sdcc.sourceforge.net/) and [Cosmic](http://www.cosmic-software.com/) compilers. For standard C commands, functions, operators etc. see the respective compiler manual or search the internet. Here we only describe the specific extensions.
@@ -197,3 +198,6 @@ putcharAttach(fct)	putchar		"set send routine (1B) for stdio putchar / printf;
 For printing floats, use below float2str() helper routine"
 putcharDetach()	putchar		detach send routine from stdio putchar / printf
 
+=======
+to do
+>>>>>>> 2e3479cff1d22eded1d4abbb9ed6dcd2021ebef3
