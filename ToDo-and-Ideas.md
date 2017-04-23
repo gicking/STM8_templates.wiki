@@ -7,6 +7,7 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - better way to implement memcopy (see SDCC mailing list)
   - test far pointer memory access for Cosmic & SDCC
   - globals at fixed address (like buffer in RAM). Could be "volatile type at xxx name = 0" ?
+  - how to copy routines to and exectue them from RAM? Required for P-flash block operations
 
 - Feature Ideas
   - optional FIFO for all interfaces (UART, SPI,...) 
@@ -15,9 +16,6 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - datalogger to STM8 P-flash (requires allocation of space in P-flash)
   - play wav from SD card via SPI & TIM1
   - optional peripheral clock disable (save power)
-  - read/write P-flash (far address range?)
-  - read/write D-flash / EEPROM (with ring buffer?)
-  - read/write option bytes
   - flash block operations (require specific code in RAM, how?)
   - variable CPU clock (currently fix 16MHz)
   - switching CPU between HSI, HSE and LSI clock
@@ -38,5 +36,11 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - Halt mode with AWU (power-saving)
   - independent watchdog (on LSI) start/service/auto-start
   - fast watchdog (on fCPU) start/service
-  - ADC...? Sequencer...?
-  - DMA delayed until STM8L
+  - ADC...? HW-sequencer...?
+  - DMA delayed until STM8L is support 
+
+- Implemented Features
+  - read/write P-flash (far address range?). See example 'General\_Examples/P-Flash_Datalogger'
+  - read/write D-flash / EEPROM. See example 'General\_Examples/EEPROM_Datalogger'
+  - read/write option bytes. See example 'General_Examples/Beeper'
+
