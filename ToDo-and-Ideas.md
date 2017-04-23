@@ -13,7 +13,6 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - optional FIFO for all interfaces (UART, SPI,...) 
   - modbus RTU / ASCII Protokoll
   - SD card write/read via fatFS (put lib into separate folder!)
-  - datalogger to STM8 P-flash (requires allocation of space in P-flash)
   - play wav from SD card via SPI & TIM1
   - optional peripheral clock disable (save power)
   - flash block operations (require specific code in RAM, how?)
@@ -39,8 +38,9 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - ADC...? HW-sequencer...?
   - DMA delayed until STM8L is support 
 
-- Implemented Features
+- Implemented Features from above List
   - read/write P-flash. See example 'General_Examples/P-Flash_Datalogger'
   - read/write D-flash / EEPROM. See example 'General_Examples/EEPROM_Datalogger'
   - read/write option bytes. See example 'General_Examples/Beeper'
+  - activate/deactivate ROM bootloader. See example 'General_Examples/Bootloader_Activation'
 
