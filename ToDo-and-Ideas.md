@@ -40,7 +40,7 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - DMA delayed until STM8L is support 
 
 - Implemented Features
-  - read/write P-flash (far address range?). See example 'General_Examples/P-Flash_Datalogger'
+  - read/write P-flash. See example 'General_Examples/P-Flash_Datalogger'
   - read/write D-flash / EEPROM. See example 'General_Examples/EEPROM_Datalogger'
   - read/write option bytes. See example 'General_Examples/Beeper'
 
