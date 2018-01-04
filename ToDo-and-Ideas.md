@@ -20,19 +20,15 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - switching CPU between HSI, HSE and LSI clock
   - measure LSI accuracy (see AWU module)
   - clock security features...?
-  - dynamic CPU clock, depending on core load (see example)
-  - switching on/off peripheral clocks 
+  - dynamic CPU clock, depending on core load
   - LIN master & slave
   - CAN interface
   - I2C master & slave
-  - LCD support via I2C
   - 1-wire interface
   - SENT interface
-  - optional attach() for all interrupt sources
   - max. complex example with everything...
-  - muBoard specific project with full HW access (with e.g. defines)
+  - [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf) specific project with full HW access (with e.g. defines)
   - check porting of (selected) Arduino libs
-  - Halt mode with AWU (power-saving)
   - independent watchdog (on LSI) start/service/auto-start
   - fast watchdog (on fCPU) start/service
   - ADC...? HW-sequencer...?
@@ -43,4 +39,6 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - read/write D-flash / EEPROM. See example 'General_Examples/EEPROM_Datalogger'
   - read/write option bytes. See example 'General_Examples/Beeper'
   - activate/deactivate ROM bootloader. See example 'General_Examples/Bootloader_Activation'
+  - LCD support via I2C. See example 'muBoard_Examples/I2C_LCD-Display
+  - Halt mode with AWU (power-saving). See example 'General_Examples/Auto-Wakeup'
 
