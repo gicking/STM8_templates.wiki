@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 # Command Reference
 
-The STM8 Templates are based on C as implemented by [SDCC](http://sdcc.sourceforge.net/) and [Cosmic](http://www.cosmic-software.com/) compilers. For standard C commands, functions, operators etc. see the respective compiler manual or search the internet. Here we only describe the specific extensions.
+The STM8 Templates are written in C and are compatible with [_SDCC_](http://sdcc.sourceforge.net/) and [_Cosmic_](http://www.cosmic-software.com/) compilers. For standard C commands, functions, operators etc. see the respective compiler manual or search the internet. Here we only describe the specific extensions.
 
 ## Constants
 

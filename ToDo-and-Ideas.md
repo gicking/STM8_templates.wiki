@@ -7,7 +7,6 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - better way to implement memcopy (see SDCC mailing list)
   - test far pointer memory access for Cosmic & SDCC
   - globals at fixed address (like buffer in RAM). Could be "volatile type at xxx name = 0" ?
-  - how to copy routines to and exectue them from RAM? Required for P-flash block operations
 
 - Feature Ideas
   - optional FIFO for all interfaces (UART, SPI,...) 
@@ -15,7 +14,7 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - SD card write/read via fatFS (put lib into separate folder!)
   - play wav from SD card via SPI & TIM1
   - optional peripheral clock disable (save power)
-  - flash block operations (require specific code in RAM, how?)
+  - flash block operations (require specific code in RAM, see [here](https://github.com/lujji/stm8-bare-min/tree/master/examples/RAM_EXEC))
   - variable CPU clock (currently fix 16MHz)
   - switching CPU between HSI, HSE and LSI clock
   - measure LSI accuracy (see AWU module)
