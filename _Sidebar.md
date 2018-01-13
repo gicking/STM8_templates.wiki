@@ -1,13 +1,28 @@
-## Wiki Pages
-* [Home](https://github.com/gicking/STM8_templates/wiki)  
+## Pages
+* [Home](Home)  
 * Getting Started
-  * [Toolchain Installation](https://github.com/gicking/STM8_templates/wiki/Toolchain-Installation)  
-  * [Building Examples](https://github.com/gicking/STM8_templates/wiki/Building-Examples)  
-  * [Compatibility Notes](https://github.com/gicking/STM8_templates/wiki/Compatibility-Notes)  
-* [Command Reference](https://github.com/gicking/STM8_templates/wiki/Command-Reference) 
-  * test 1  
-    * test a
-    * test b
-  * test 2  
-* [To Do's & Ideas](https://github.com/gicking/STM8_templates/wiki/ToDo-and-Ideas)  
-* [Legal Stuff](https://github.com/gicking/STM8_templates/wiki/Legal-Stuff)  
+  * [Toolchain Installation](Toolchain-Installation)  
+  * [Building Examples](Building-Examples)  
+  * [Compatibility Notes](Compatibility-Notes)  
+* [Command Reference](Command-Reference)
+  * [General](General-Commands)
+    * [Digital I/O](General-Commands#digital-io)
+    * [Analog I/O](General-Commands#analog-io)
+    * [Advanced I/O](General-Commands#advanced-io)
+    * [Time](General-Commands#time)
+    * [General Math](General-Commands#general-math)
+    * [Trigonometry](General-Commands#trigonometry)
+    * [Characters](General-Commands#characters)
+    * [Random Numbers](General-Commands#random-numbers)
+    * [Bits and Bytes](General-Commands#bits-and-bytes)
+    * [Interrupts](General-Commands#interrupts)
+    * [Communication](General-Commands#communication)
+  * Libraries
+    * [I2C LCD](I2C-LCD)
+* [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md) 
+  * [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
+  * [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
+  * [muBoard](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples)
+  * [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
+* [To Do's & Ideas](ToDo-and-Ideas)  
+* [Legal Stuff](Legal-Stuff)  

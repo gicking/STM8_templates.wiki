@@ -1,6 +1,16 @@
-Currently the STM8 Template header, libraries and examples are only compatible with STM8S (standard) and STM8A (automotive) devices. Support for the newer STM8L (low-power) line is still on the to-do list. Did I mention that volunteers are highly welcome...? 
+Currently the _STM8\_Templates_ header, libraries and examples are only compatible with STM8S (standard) and STM8A (automotive) devices. Support for the newer STM8L (low-power) line is still on the to-do list. Did I mention that volunteers are highly welcome...? 
 
-Most of the projects have been developed for and tested with the [_STM8S Discovery Board_](http://www.st.com/en/evaluation-tools/stm8s-discovery.html) or the proprietary [_muBoard_](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf). 
+Most of the projects have been developed for and tested with the [STM8S Discovery Board](http://www.st.com/en/evaluation-tools/stm8s-discovery.html) 
+<p align="center"> 
+  <img src="Images/stm8s_discovery.jpg">
+</p>
 
-In contrast to Arduino, access to pins in _STM8\_Templates_ is **always** via physical port+pin. Therefore **no board-specific pin mapping** is used (or required), and pin assignment is only by the project files. For details see the [Command Reference](Command-Reference) or the example projects.
+and the custom [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/event_media/160611_Vortrag_Interpreter.pdf), developed at [Robert Bosch](https://www.bosch.com/) for validation of circuits and ICs.
+<p align="center"> 
+  <img src="Images/muBoard.jpg">
+</p>
+
+In the future I plan to also test other STM8 devices, e.g. STM8L, and different boards. However, first I want to focus on a reasonable feature set, a stable build process, and - last but not least - a useable reference. 
+
+Note that access to pins in _STM8\_Templates_ is always via physical port+pin (unlike Arduino). Reason is that I wanted to avoid board-specific pin mapping in order to make porting to different boards more transparent. As a consequence pin assignment is done within the projects directly. For details see the [Command Reference](Command-Reference) and the provided example projects.
 
