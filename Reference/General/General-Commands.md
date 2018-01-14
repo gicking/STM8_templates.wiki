@@ -13,6 +13,7 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 ## Analog I/O
 - analogRead()
 
+
 ## Advanced I/O
 - tone()
 - noTone()
@@ -22,26 +23,58 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - shiftOut()
 - pwm
 
+
 ## Time
--delay()
+- sw_delay()
+- sw_delayMicroseconds()
+- sw_delayNOP()
+- delay()
 - delayMicroseconds()
-- micros()
 - millis()
+- micros()
+- flagMilli()
+- clearFlagMilli()
+- setTimeout()
+- checkTimeout()
+- stopClock()
+- startClock()
+- attachInterruptMillis()
+- detachInterruptMillis()
+
+
+## Timer 3
+#### Time
+  - highRez_delay()
+  - highRez_delayMicroseconds()
+  - highRez_delayNanoseconds()
+#### PWM Generation
+- TIM3_setFrequency
+- TIM3_setDutyCycle
+- TIM3_setDutyCycleAll
+#### Interrupts
+- TIM3_enable_UPD_interrupt()
+- TIM3_disable_UPD_interrupt()
+- TIM3_enable_CAPCOM_interrupt()
+- TIM3_disable_CAPCOM_interrupt()
+
 
 ## General Math
-- abs()
-- constrain()
-- map()
-- max()
-- min()
-- pow()
-- sq()
-- sqrt()
+- [abs()](abs)
+- [constrain()](constrain)
+- [map()](map)
+- [scale()](scale)
+- [max()](max)
+- [min()](min)
+- [pow()](pow)
+- [sq()](sq)
+- [sqrt()](sqrt)
+
 
 ## Trigonometry
 - cos()
 - sin()
 - tan()
+
 
 ## Characters
 - isAlpha()
@@ -58,9 +91,12 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - isUpperCase()
 - isWhitespace()
 
+
 ## Random Numbers
-- random()
-- randomSeed()
+- [randomSeed()](randomSeed)
+- [random()](random)
+- [randomIn()](randomIn)
+
 
 ## Bits and Bytes
 - bit()
@@ -71,9 +107,11 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - highByte()
 - lowByte()
 
+
 ## Interrupts
 - interrupts()
 - noInterrupts()
+
 
 ## Communication
 - serial
