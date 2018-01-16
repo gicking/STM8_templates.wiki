@@ -24,7 +24,7 @@ commands.sort()
 fp = open("Command-Index.md", "w")
 fp.write('\n\n')
 for command in commands:
-  fp.write('['+command+"()]("+command+")\n")
+  fp.write('  - ['+command+"()]("+command+")\n")
 fp.write('\n\n')
 fp.flush()
 fp.close()
