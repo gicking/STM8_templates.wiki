@@ -5,6 +5,11 @@
   * [Building Examples](Building-Examples)  
   * [Compatibility Notes](Compatibility-Notes)  
 * [Command Reference](Command-Reference)
+  * [Index](Command-Index)
+  * Constants
+    * [Integer Constants](Integer-Constants)
+    * [Float Constants](Float-Constants)
+    * [Predefined Constants](Predefined-Constants)
   * [General](General-Commands)
     * [Digital I/O](General-Commands#digital-io)
     * [Analog I/O](General-Commands#analog-io)

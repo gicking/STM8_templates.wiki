@@ -1,4 +1,4 @@
-List of general commands. These are loosely based on [Arduino](https://www.arduino.cc/) nomenclature. However, note that details may differ for various reasons, e.g. hardware functionality.
+List of general commands. These are loosely based on [Arduino](https://www.arduino.cc/) nomenclature. However, note that details may differ for various reasons, e.g. different hardware functionality of STM8 compared to ATMega.
 
 ## Digital I/O
 - [pinMode()](pinMode)
@@ -10,10 +10,6 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - [configExintEdge()](configExintEdge)
 
 
-## Analog I/O
-- analogRead()
-
-
 ## Advanced I/O
 - tone()
 - noTone()
@@ -21,7 +17,6 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - pulseInLong()
 - shiftIn()
 - shiftOut()
-- pwm
 
 
 ## Time
@@ -36,7 +31,7 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - clearFlagMilli()
 - setTimeout()
 - checkTimeout()
-- stopClock()
+- [stopClock()](stopClock)
 - startClock()
 - attachInterruptMillis()
 - detachInterruptMillis()
@@ -71,25 +66,26 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 
 
 ## Trigonometry
-- cos()
-- sin()
-- tan()
-
+- [cos()](cos())
+- [sin()](sin())
+- [tan()](tan())
+- [rad2deg()](rad2deg)
+- [deg2rad()](deg2rad)
 
 ## Characters
-- isAlpha()
-- isAlphaNumeric()
-- isAscii()
-- isControl()
-- isDigit()
-- isGraph()
-- isHexadecimalDigit()
-- isLowerCase()
-- isPrintable()
-- isPunct()
-- isSpace()
-- isUpperCase()
-- isWhitespace()
+- [isAlpha()](isAlpha)
+- [isAlphaNumeric()](isAlphaNumeric)
+- [isAscii()](isAscii)
+- [isControl()](isControl)
+- [isDigit()](isDigit)
+- [isGraph()](isGraph)
+- [isHexadecimalDigit()](isHexadecimalDigit)
+- [isLowerCase()](isLowerCase)
+- [isPrintable()](isPrintable)
+- [isPunct()](isPunct)
+- [isSpace()](isSpace)
+- [isUpperCase()](isUpperCase)
+- [isWhitespace()](isWhitespace)
 
 
 ## Random Numbers
@@ -99,18 +95,19 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 
 
 ## Bits and Bytes
-- bit()
-- bitClear()
-- bitRead()
-- bitSet()
-- bitWrite()
-- highByte()
-- lowByte()
+- [bit()](bit)
+- [bitClear()](bitClear)
+- [bitRead()](bitRead)
+- [bitSet()](bitSet)
+- [bitToggle()](bitToggle)
+- [bitWrite()](bitWrite)
+- [highByte()](highByte)
+- [lowByte()](lowByte)
 
 
 ## Interrupts
-- interrupts()
-- noInterrupts()
+- [interrupts()](interrupts)
+- [noInterrupts()](noInterrupts)
 
 
 ## Communication
