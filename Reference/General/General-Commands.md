@@ -31,8 +31,8 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - clearFlagMilli()
 - setTimeout()
 - checkTimeout()
+- [startClock()](startClock)
 - [stopClock()](stopClock)
-- startClock()
 - attachInterruptMillis()
 - detachInterruptMillis()
 
