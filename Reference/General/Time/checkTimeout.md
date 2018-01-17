@@ -1,0 +1,86 @@
+<!--- ---------------------  --->
+<!--- checkTimeout() description  --->
+<!--- ---------------------  --->
+
+# Description
+
+Checks the expiry of one of multiple timeout clocks. Timeouts are started via [setTimeout()](setTimeout).
+The number of different timeouts is `NUM_TIMEOUTS=5` by default. Different values can be set via `config.h`.
+
+Notes:
+  - timeouts are based on the 1ms clock, and therefore require the 1ms clock (via TIM4 interrupt) to be active. For details refer to decription of [millis()](millis).
+  - automatic scheduling in background, i.e. without polling, is easily done by combining timeouts and [attachInterruptMillis()](attachInterruptMillis) (see example).
+
+
+## Inclusion
+<!--- declare header to include and #define required  --->
+
+- defined in `timeout.h`
+- **not** loaded by `main_general.h`
+- in `config.h` set `#define USE_TIM4_UPD_ISR` for time-keeping functions (see [millis()](millis)).
+- for different numbers of timeouts, add `#define NUM_TIMEOUTS newVal` in `config.h`
+
+
+## Syntax
+
+checkTimeout(n)
+
+
+## Parameters
+
+- input: 
+  - n: index of timeout clock to set (0..NUM_TIMEOUTS-1)
+
+- output: 
+  - none
+  
+  
+## Returns
+
+- `true` if timeout n has expired, `false` otherwise
+
+
+
+## Example Code
+
+The below code realizes a (very) simple timeout using a timout clock.
+
+<!--- start indent with 4 spaces for formating as code  --->
+
+    #include "main_general.h"
+    #include "timeout.h"
+    
+    void setup() {
+      pinMode(PORT_H, pin3, OUTPUT);
+      setTimeout(0, 123);
+    }
+
+    void loop() {
+      if (checkTimeout(0)) {
+        setTimeout(0, 123);
+        pinSet(PORT_H, pin2) ^= 1;
+      }
+    }
+    
+<!--- end indent  --->
+
+
+## Relevant Tutorial
+
+- [`General_Examples/Attach_1ms_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Attach_1ms_Interrupt)
+
+
+## See also
+
+  - [setTimeout()](setTimeout)
+  - [delay()](delay)
+  - [delayMicroseconds()](delayMicroseconds)
+  - [millis()](millis)
+  - [micros()](micros)
+  - [flagMilli()](flagMilli)
+  - [clearFlagMilli()](clearFlagMilli)
+  - [startClock()](startClock)
+  - [stopClock()](stopClock)
+  - [attachInterruptMillis()](attachInterruptMillis)
+  - [detachInterruptMillis()](detachInterruptMillis)
+
