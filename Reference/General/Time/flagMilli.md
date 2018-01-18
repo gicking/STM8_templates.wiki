@@ -76,16 +76,20 @@ The below code toggles pin PD0 every 500ms (non-blocking).
 
 ## See also
 
+  - [sw_delay()](sw_delay)
+  - [sw_delayMicroseconds()](sw_delayMicroseconds)
+  - [sw_delayNOP()](sw_delayNOP)
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
   - [micros()](micros)
-  - [flagMilli()](flagMilli)
   - [clearFlagMilli()](clearFlagMilli)
   - [setTimeout()](setTimeout)
   - [checkTimeout()](checkTimeout)
+  - [startStopwatch()](startStopwatch)
+  - [getStopwatch()](getStopwatch)
   - [startClock()](startClock)
   - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-  - interrupt routines of modules, e.g. UART or timers
+

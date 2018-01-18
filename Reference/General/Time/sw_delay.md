@@ -80,18 +80,20 @@ maintained. However, at high interrupt load, `sw_delay()` becomes inaccurate.
 
 ## See also
 
+  - [sw_delayMicroseconds()](sw_delayMicroseconds)
+  - [sw_delayNOP()](sw_delayNOP)
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
   - [micros()](micros)
   - [flagMilli()](flagMilli)
   - [clearFlagMilli()](clearFlagMilli)
-  - [startClock()](startClock)
-  - [stopClock()](stopClock)
   - [setTimeout()](setTimeout)
   - [checkTimeout()](checkTimeout)
   - [startStopwatch()](startStopwatch)
   - [getStopwatch()](getStopwatch)
+  - [startClock()](startClock)
+  - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-  - interrupt routines of modules, e.g. UART or timers
+

@@ -79,18 +79,20 @@ maintained.
 
 ## See also
 
-  - [delay()](delay)
+  - [sw_delay()](sw_delay)
+  - [sw_delayMicroseconds()](sw_delayMicroseconds)
+  - [sw_delayNOP()](sw_delayNOP)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
   - [micros()](micros)
   - [flagMilli()](flagMilli)
   - [clearFlagMilli()](clearFlagMilli)
-  - [startClock()](startClock)
-  - [stopClock()](stopClock)
   - [setTimeout()](setTimeout)
   - [checkTimeout()](checkTimeout)
   - [startStopwatch()](startStopwatch)
   - [getStopwatch()](getStopwatch)
+  - [startClock()](startClock)
+  - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-  - interrupt routines of modules, e.g. UART or timers
+

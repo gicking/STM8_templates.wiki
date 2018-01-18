@@ -82,6 +82,8 @@ timer-based PWM output are maintained. However, at high interrupt load, `sw_dela
 
 ## See also
 
+  - [sw_delay()](sw_delay)
+  - [sw_delayNOP()](sw_delayNOP)
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
@@ -90,8 +92,10 @@ timer-based PWM output are maintained. However, at high interrupt load, `sw_dela
   - [clearFlagMilli()](clearFlagMilli)
   - [setTimeout()](setTimeout)
   - [checkTimeout()](checkTimeout)
+  - [startStopwatch()](startStopwatch)
+  - [getStopwatch()](getStopwatch)
   - [startClock()](startClock)
   - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-  - interrupt routines of modules, e.g. UART or timers
+

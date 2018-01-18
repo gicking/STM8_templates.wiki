@@ -74,6 +74,8 @@ the interrupts again via [interrupts()](interrupts), afterwards.
 
 ## See also
 
+  - [sw_delay()](sw_delay)
+  - [sw_delayMicroseconds()](sw_delayMicroseconds)
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
@@ -82,8 +84,10 @@ the interrupts again via [interrupts()](interrupts), afterwards.
   - [clearFlagMilli()](clearFlagMilli)
   - [setTimeout()](setTimeout)
   - [checkTimeout()](checkTimeout)
+  - [startStopwatch()](startStopwatch)
+  - [getStopwatch()](getStopwatch)
   - [startClock()](startClock)
   - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-  - interrupt routines of modules, e.g. UART or timers
+
