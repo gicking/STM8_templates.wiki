@@ -68,11 +68,16 @@ The below code disables the time-keeping interrupt, performs some time-critical 
 
 ## See also
 
-  - [interrupts()](interrupts)
-  - [noInterrupts()](noInterrupts)
+  - [delay()](delay)
+  - [delayMicroseconds()](delayMicroseconds)
+  - [millis()](millis)
+  - [micros()](micros)
+  - [flagMilli()](flagMilli)
+  - [clearFlagMilli()](clearFlagMilli)
+  - [setTimeout()](setTimeout)
+  - [checkTimeout()](checkTimeout)
   - [startClock()](startClock)
+  - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
   - interrupt routines of modules, e.g. UART or timers
-
-

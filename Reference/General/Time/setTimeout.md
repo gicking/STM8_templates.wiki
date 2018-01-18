@@ -8,7 +8,7 @@ Start one of multiple timeout clocks. Expiry of the timeouts can be checked via 
 The number of different timeouts is `NUM_TIMEOUTS=5` by default. Different values can be set via `config.h`.
 
 Notes:
-  - timeouts are based on the 1ms clock, and therefore require the 1ms clock (via TIM4 interrupt) to be active. For details refer to decription of [millis()](millis).
+  - timeouts are based on the 1ms clock, and therefore require the TIM4 interrupt to be active. For details refer to decription of [millis()](millis).
   - automatic scheduling in background, i.e. without polling, is easily done by combining timeouts and [attachInterruptMillis()](attachInterruptMillis) (see example).
 
 
@@ -44,7 +44,7 @@ setTimeout(n, ms)
 
 ## Example Code
 
-The below code realizes a (very) simple timeout using a timout clock.
+The below code realizes a (very) simple scheduler using a timout clock.
 
 <!--- start indent with 4 spaces for formating as code  --->
 
@@ -52,14 +52,14 @@ The below code realizes a (very) simple timeout using a timout clock.
     #include "timeout.h"
     
     void setup() {
-      pinMode(PORT_H, pin3, OUTPUT);
+      pinMode(PORT_D, pin0, OUTPUT);
       setTimeout(0, 123);
     }
 
     void loop() {
       if (checkTimeout(0)) {
         setTimeout(0, 123);
-        pinSet(PORT_H, pin2) ^= 1;
+        pinSet(PORT_D, pin0) ^= 1;
       }
     }
     
@@ -73,15 +73,16 @@ The below code realizes a (very) simple timeout using a timout clock.
 
 ## See also
 
-  - [checkTimeout()](checkTimeout)
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
   - [micros()](micros)
   - [flagMilli()](flagMilli)
   - [clearFlagMilli()](clearFlagMilli)
+  - [setTimeout()](setTimeout)
+  - [checkTimeout()](checkTimeout)
   - [startClock()](startClock)
   - [stopClock()](stopClock)
   - [attachInterruptMillis()](attachInterruptMillis)
   - [detachInterruptMillis()](detachInterruptMillis)
-
+  - interrupt routines of modules, e.g. UART or timers
