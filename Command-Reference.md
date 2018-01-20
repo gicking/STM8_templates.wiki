@@ -4,19 +4,18 @@ The _STM8\_Templates_ are written in C and are compatible with [SDCC](http://sdc
 
 - [General commands](General-Commands) like digital and analog I/O, etc.
   - [Digital I/O](General-Commands#digital-io)
-  - [Analog I/O](General-Commands#analog-io)
   - [Advanced I/O](General-Commands#advanced-io)
   - [Time](General-Commands#time)
-    - [Timer 3](General-Commands#timer-3)
   - [General Math](General-Commands#general-math)
   - [Trigonometry](General-Commands#trigonometry)
   - [Characters](General-Commands#characters)
   - [Random Numbers](General-Commands#random-numbers)
   - [Bits and Bytes](General-Commands#bits-and-bytes)
   - [Interrupts](General-Commands#interrupts)
-  - [Communication](General-Commands#communication)
+  - [Output and Input](General-Commands#output-and-input)
 
 **Additional Libraries**
+  - [I2C](I2C) I2C communication
   - [I2C LCD](I2C-LCD) control 2x16 LCD via I2C
   
 

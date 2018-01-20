@@ -39,22 +39,6 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - [detachInterruptMillis()](detachInterruptMillis)
 
 
-## Timer 3
-#### Time
-  - highRez_delay()
-  - highRez_delayMicroseconds()
-  - highRez_delayNanoseconds()
-#### PWM Generation
-- TIM3_setFrequency
-- TIM3_setDutyCycle
-- TIM3_setDutyCycleAll
-#### Interrupts
-- TIM3_enable_UPD_interrupt()
-- TIM3_disable_UPD_interrupt()
-- TIM3_enable_CAPCOM_interrupt()
-- TIM3_disable_CAPCOM_interrupt()
-
-
 ## General Math
 - [abs()](abs)
 - [constrain()](constrain)
@@ -73,6 +57,7 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - [tan()](tan())
 - [rad2deg()](rad2deg)
 - [deg2rad()](deg2rad)
+
 
 ## Characters
 - [isAlpha()](isAlpha)
@@ -112,6 +97,9 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - [noInterrupts()](noInterrupts)
 
 
-## Communication
-- serial
+## Output and Input
+- [putcharAttach()](putcharAttach)
+- [putcharDetach()](putcharDetach)
+- [getcharAttach()](getcharAttach)
+- [getcharDetach()](getcharDetach)
 

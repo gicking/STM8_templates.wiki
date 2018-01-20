@@ -78,5 +78,6 @@ The below code prints "hello world" to both LCD lines.
 ## See also
 
   - [lcd_init()](lcd_init-I2C)
-  - [lcd_print()](lcd_print-I2C)
+  - [lcd_clear()](lcd_clear-I2C)
+  - [I2C](I2C)
 
