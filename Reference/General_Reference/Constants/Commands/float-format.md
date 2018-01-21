@@ -1,20 +1,20 @@
 <!--- ---------------------  --->
-<!--- Floating Constants     --->
+<!--- Floating Format     --->
 <!--- ---------------------  --->
 
 # Description
 
-Similar to integer constants, floating point constants are used to make code more readable. Floating point constants are swapped at compile time for the value to which the expression evaluates.
+Similar to integer numerals, floating point numbers are used to make code more readable. Floating point numbers are swapped at compile time for the value to which the expression evaluates.
 
-**Example Code:** `n = 0.005;  // 0.005 is a floating point constant`
+**Example Code:** `n = 0.005;  // 0.005 is a floating point number`
 
 
 # Notes and Warnings
 
-  - Floating point constants can also be expressed in a variety of scientific notation. 'E' and 'e' are both accepted as valid exponent indicators.
+  - Floating point numbers can be expressed in a variety of scientific notation. 'E' and 'e' are both accepted as valid exponent indicators.
   - `double` is not supported by SDCC or Cosmic compilers. Therefore you have to be wary of increased rounding errors.
 
-| Floating-Point Constant | Evaluates To  | Also Evaluates To |
+| Floating-Point Number   | Evaluates To  | Also Evaluates To |
 | ----------------------- | ------------- | ----------------- |
 | 10.0                    | 10            |                   |                                                               |
 | 2.34E5                  | 2.34 * 10^5   | 234000            |                                                               |
@@ -23,6 +23,6 @@ Similar to integer constants, floating point constants are used to make code mor
 
 ## See also
 
-  - [integer constants](integer-constants)
+  - [integer format](integer-format)
   - [predefined constants](predefined-constants)
   

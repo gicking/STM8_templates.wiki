@@ -35,6 +35,6 @@ For additional, predefined macros, please refer to the respective C compiler ref
 
 ## See also
 
-  - [floating point constants](float-constants)
-  - [integer constants](integer-constants)
+  - [floating point format](float-format)
+  - [integer format](integer-format)
 

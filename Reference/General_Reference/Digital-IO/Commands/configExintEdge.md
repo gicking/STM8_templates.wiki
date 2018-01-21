@@ -50,28 +50,22 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 
 <!--- start indent with 4 spaces for formating as code  --->
 
-    #include "main_general.h"   // board-independent main
+    #include "main_general.h"
 
     uint16_t   count=0;
     
-    // Port_E EXINT ISR
-    ISR_HANDLER(PORTE_ISR, __EXTIE_VECTOR__) {
-      
-      // increase counter
+    ISR_HANDLER(PORTE_ISR, __PORTE_VECTOR__)
+    {
       count++
-
-    } // PORTE_ISR
+    }
     
-
     void setup()
     {
-      // configure PE5 as input pull-up with interrupt
+      noInterrupts();
       pinMode(PORT_E, pin5, INPUT_PULLUP_INTERRUPT);
-  
-      // PE* EXINT on falling edge 
       configExintEdge(PORT_E, FALLING);
+      interrupts(); 
     }
-
 
     void loop()
     {

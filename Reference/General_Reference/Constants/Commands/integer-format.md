@@ -1,13 +1,13 @@
 <!--- ---------------------  --->
-<!--- Integer Constants      --->
+<!--- Integer Format      --->
 <!--- ---------------------  --->
 
 # Description
 
-Integer constants are numbers that are used directly in a sketch, like `123`. 
-By default, these numbers are treated as int but you can change this with the `U` and `L` modifiers (see below).
+Integer numerals are numbers that are used directly in a sketch, like `123`. 
+By default, these numbers are treated as `int` but you can change this with the `U` and `L` modifiers (see below).
 
-Normally, integer constants are treated as base 10 (decimal) integers, but special notation (formatters) may be used to enter numbers in other bases.
+Normally, integer numbers are treated as base 10 (decimal) integers, but special notation (formatters) may be used to enter numbers in other bases.
 
 | Base             | Example   | Formatter    | Comment                                                       |
 | ---------------- | --------- | ------------ |  ------------------------------------------------------------ |
@@ -19,7 +19,7 @@ Normally, integer constants are treated as base 10 (decimal) integers, but speci
 
 ## Decimal (base 10)
 
-This is the common-sense math with which you are acquainted. Constants without other prefixes are assumed to be in decimal format.
+This is the common-sense math with which you are acquainted. Numbers without other prefixes are assumed to be in decimal format.
 
 **Example Code:** `n = 101;     // same as 101 decimal   ((1 * 10^2) + (0 * 10^1) + 1)`
 
@@ -42,8 +42,8 @@ Only the characters `0` through `7` are valid. Octal values are indicated by the
 
 **Example Code:** `n = 0101;    // same as 65 decimal   ((1 * 8^2) + (0 * 8^1) + 1)`
 
-It is possible to generate a hard-to-find bug by (unintentionally) including a leading zero before a constant 
-and having the compiler unintentionally interpret your constant as octal.
+It is possible to generate a hard-to-find bug by (unintentionally) including a leading zero before a number 
+and having the compiler unintentionally interpret your number as octal.
 
 
 ## Hexadecimal (base 16)
@@ -56,15 +56,15 @@ Hex values are indicated by the prefix "`0x`". Note that `A-F` may be syted in u
 
 # Notes and Warnings
 
-By default, an integer constant is treated as an int with the attendant limitations in values. 
-To specify an integer constant with another data type, follow it with:
-  - `u` or `U` to force the constant into an unsigned data format. Example: `33u`
-  - `l` or `L` to force the constant into a long data format. Example: `100000L`
-  - `ul` or `UL` to force the constant into an unsigned long constant. Example: `32767ul`
+By default, an integer number is treated as an int with the attendant limitations in values. 
+To specify an integer number with another data type, follow it with:
+  - `u` or `U` to force the number into an unsigned data format. Example: `33u`
+  - `l` or `L` to force the number into a long data format. Example: `100000L`
+  - `ul` or `UL` to force the number into an unsigned long number. Example: `32767ul`
 
 
 ## See also
 
-  - [floating point constants](float-constants)
+  - [floating point format](float-format)
   - [predefined constants](predefined-constants)
   

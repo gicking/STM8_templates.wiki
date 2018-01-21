@@ -1,21 +1,25 @@
 The _STM8\_Templates_ are written in C and are compatible with [SDCC](http://sdcc.sourceforge.net/) and [Cosmic](http://www.cosmic-software.com/) compilers. For standard C commands, functions, operators etc. see the respective compiler manual or search the internet, e.g. [here](https://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html). Here only specific extensions and optional libraries are described.
 
-- [Index of Commands](Command-Index)
+- [Alphabetic Command Index](Command-Index)
 
-- [General commands](General-Commands) like digital and analog I/O, etc.
-  - [Digital I/O](General-Commands#digital-io)
-  - [Advanced I/O](General-Commands#advanced-io)
-  - [Time](General-Commands#time)
-  - [General Math](General-Commands#general-math)
-  - [Trigonometry](General-Commands#trigonometry)
-  - [Characters](General-Commands#characters)
-  - [Random Numbers](General-Commands#random-numbers)
-  - [Bits and Bytes](General-Commands#bits-and-bytes)
-  - [Interrupts](General-Commands#interrupts)
-  - [Output and Input](General-Commands#output-and-input)
+- [General](General-Reference) Commands
+  - [Number Formats and Constants](Constants)
+  - [Digital I/O](Digital-IO) Control
+  - [Advanced I/O](Advanced-IO) Control
+  - [Time](Time) Keeping Functions
+  - [Math](Math) Functions
+  - [Characters](Characters) Checking
+  - [Random Number](Randon-Numbers) Generation
+  - [Bits and Bytes](Bits-and-Bytes) Manipulation
+  - [Interrupt](Interrupt) Handling
+  - [Misc](Misc) Low-Level Commands
+  - [Console](Console) Input and Output
+  - [I2C](I2C) Communication
+  - [Power Saving](Power-Saving) Modes
 
-**Additional Libraries**
-  - [I2C](I2C) I2C communication
-  - [I2C LCD](I2C-LCD) control 2x16 LCD via I2C
-  
+- [STM8S Discovery](STM8S-Discovery-Reference) Specific Commands
+  - (empty)
+ 
+- [muBoard](muBoard-Reference) Specific Commands
+  - [I2C LCD](I2C-LCD) Output on a 2x16 Display
 

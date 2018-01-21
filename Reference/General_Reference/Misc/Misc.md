@@ -103,3 +103,10 @@ List of general commands. These are loosely based on [Arduino](https://www.ardui
 - [getcharAttach()](getcharAttach)
 - [getcharDetach()](getcharDetach)
 
+
+## Misc
+- [NOP](NOP)
+- [SW_RESET](SW_RESET)
+- [TRIGGER_TRAP](TRIGGER_TRAP)
+
+

@@ -10,7 +10,7 @@ and the custom [muBoard](https://frosch.piandmore.de/en/pam9/call/public-media/e
   <img src="Images/muBoard.jpg">
 </p>
 
-In the future I plan to also test other STM8 devices, e.g. STM8L, and different boards. However, first I want to focus on a reasonable feature set, a stable build process, and - last but not least - a useable reference. 
+I plan to add other STM8 devices, e.g. STM8L, and different boards in the future. However, first I want to focus on a reasonable feature set, a stable build process, and - last but not least - a useable reference. 
 
 Note that access to pins in _STM8\_Templates_ is always via physical port+pin (unlike Arduino). Reason is that I wanted to avoid board-specific pin mapping in order to make porting to different boards more transparent. As a consequence pin assignment is done within the projects directly. For details see the [Command Reference](Command-Reference) and the provided example projects.
 
