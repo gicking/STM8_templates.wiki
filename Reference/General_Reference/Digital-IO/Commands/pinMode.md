@@ -8,7 +8,8 @@ Configures the specified I/O pin as input or output. Inputs can optionally be co
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
-  - for external interrupts, port edge sensitivity also has to be set via [configExintEdge()](configExintEdge)
+  - for external port interrupts, also set edge sensitivity via [configEdgeExint()](configEdgeExint)
+  - for top level pin interrupt, also set edge sensitivity via [configEdgeTLI()](configEdgeTLI)
 
 
 ## Inclusion
@@ -82,7 +83,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 - `pinMode()` does for a single port pin, what `portMode()` does for all 8 port pins. Advantage is a more simple API with one parameter instead of three bitmasks
 
 EXINT specific:
-- after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configExintEdge()](configExintEdge)
+- after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configEdgeExint()](configEdgeExint)
 - a floating pin configured as input with interrupt enabled can generate excessive interrupt load and effectively stall the device. Therefore configure EXINT pins with pull-up or assert stable levels via the external circuit 
 
 To **avoid damage**
@@ -98,5 +99,6 @@ To **avoid damage**
   - [portSet()](portSet)
   - [pinRead()](pinRead)
   - [portRead()](portRead)
-  - [configExintEdge()](configExintEdge)
+  - [configEdgeExint()](configEdgeExint)
+  - [configEdgeTLI()](configEdgeTLI)
 

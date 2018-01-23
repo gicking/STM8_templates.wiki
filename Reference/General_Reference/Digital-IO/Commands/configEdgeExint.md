@@ -1,10 +1,10 @@
 <!--- ---------------------  --->
-<!--- configExintEdge() description  --->
+<!--- configEdgeExint() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Function to set external interrupt (EXTI) sensitivity for complete port, or top-level interrupt (TLI) pin. Note that for port interrupts, all 8 port pins share the same edge sensitivity.
+Function to set the edge sensitivity for the external port interrupt (EXTI). Note that for port interrupts, all 8 port pins share the same edge sensitivity.
 
 Notes:
   - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of a static low pin, change edge sensitivity prior to enabling the external interrupt.
@@ -17,6 +17,7 @@ Notes:
 - defined in `gpio.h`
 - auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_PORTx_ISR` (x=`A..F`) for single port, or `#define USE_PORT_ISR` for all EXINT-capable ports `PA..PF`. Note that for each activated port, a respective interrupt service routine is required.
+- for the `TLI` capable pin, e.g. `PD7`, use command [configEdgeTLI()](configEdgeTLI) instead
 
 
 ## Syntax
@@ -27,12 +28,12 @@ configExintEdge(port, sensitivity);
 ## Parameters
 
 - input: 
-  - port:        port to configure, e.g. `PORT_A`, or `TLI`for pin interrupt
+  - port:        port to configure, e.g. `PORT_A`
   - sensitivity: edge sensitivity to set
     - `LOW`                      : EXTI on low level. Warning: **can stall device on pin static low**
     - `CHANGE`                   : EXTI on both edges
-    - `RISING`                   : EXTI/TLI on rising edge
-    - `FALLING`                  : EXTI/TLI on falling edge
+    - `RISING`                   : EXTI on rising edge
+    - `FALLING`                  : EXTI on falling edge
 
 - output: 
   - none
@@ -62,8 +63,8 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
     void setup()
     {
       noInterrupts();
+      configEdgeExint(PORT_E, FALLING);
       pinMode(PORT_E, pin5, INPUT_PULLUP_INTERRUPT);
-      configExintEdge(PORT_E, FALLING);
       interrupts(); 
     }
 
@@ -77,8 +78,7 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 
 ## Relevant Tutorial
 
-- port interrupt: [`General_Examples/Port_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Port_Interrupt)
-- pin interrupt: [`General_Examples/Pin_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Interrupt)
+- [`General_Examples/Port_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Port_Interrupt)
 
 
 ## Notes and Warnings
@@ -86,7 +86,6 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 - before changing the edge sensitivity, globally disable interrupts via [noInterrupts()](noInterrupts). Re-enable them afterwards via [interrupts()](interrupts).
 - to use EXTIs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
 - use port edge sensitivity `LOW` with care, e.g. disable in ISR. Else a port pin with static low level can stall the device
-- xxx TLI  (correspond to `INT`pins in Arduino) only need to be 
 
 To **avoid damage**
 - do not expose I/Os to voltages outside [-0.3V; Vdd+0.3V], else limit injection currents to the specificied limits 
@@ -102,4 +101,5 @@ To **avoid damage**
   - [portSet()](portSet)
   - [pinRead()](pinRead)
   - [portRead()](portRead)
+  - [configEdgeTLI()](configEdgeTLI)
 

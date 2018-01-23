@@ -86,5 +86,6 @@ To **avoid damage**
   - [portSet()](portSet)
   - [pinRead()](pinRead)
   - [portRead()](portRead)
-  - [configExintEdge()](configExintEdge)
+  - [configEdgeExint()](configEdgeExint)
+  - [configEdgeTLI()](configEdgeTLI)
 

@@ -8,7 +8,8 @@ Individually configure each of the specified 8 port pins of the specified I/O po
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
-  - for external interrupts, port edge sensitivity also has to be set via [configExintEdge()](configExintEdge)
+  - for external port interrupts, also set edge sensitivity via [configEdgeExint()](configEdgeExint)
+  - for top level pin interrupt, also set edge sensitivity via [configEdgeTLI()](configEdgeTLI)
 
 
 ## Inclusion
@@ -76,7 +77,7 @@ The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7`
 - `portMode()` does for a complete 8-pin port, what `pinMode()` does for a single port pin. Disadvantage is a more complex API with three bitmasks instead of one parameter
 
 EXINT specific:
-- after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configExintEdge()](configExintEdge)
+- after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configEdgeExint()](configEdgeExint)
 - a floating pin configured as input with interrupt enabled can generate excessive interrupt load and effectively stall the device. Therefore configure EXINT pins with pull-up or assert stable levels via the external circuit 
 
 To **avoid damage**
@@ -92,5 +93,6 @@ To **avoid damage**
   - [portSet()](portSet)
   - [pinRead()](pinRead)
   - [portRead()](portRead)
-  - [configExintEdge()](configExintEdge)
+  - [configEdgeExint()](configEdgeExint)
+  - [configEdgeTLI()](configEdgeTLI)
 
