@@ -4,11 +4,11 @@
 
 # Description
 
-Function to set external interrupt sensitivity for complete port, or top-level interrupt (TLI) pin. Note that for port interrupts, all 8 port pins share the same edge sensitivity.
+Function to set external interrupt (EXTI) sensitivity for complete port, or top-level interrupt (TLI) pin. Note that for port interrupts, all 8 port pins share the same edge sensitivity.
 
 Notes:
-  - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of pins static low, configure edge sensitivity prior to configuring a pin as input with interrupt
-  - for an EXINT the respective pin must also be configured as input with interrupt via [pinMode()](pinMode) or [portMode()](portMode)
+  - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of a static low pin, change edge sensitivity prior to enabling the external interrupt.
+  - to enable an external interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
 
 
 ## Inclusion
@@ -27,12 +27,12 @@ configExintEdge(port, sensitivity);
 ## Parameters
 
 - input: 
-  - port:        EXINT port to configure, e.g. `PORT_A`, or `TLI`for pin interrupt
+  - port:        port to configure, e.g. `PORT_A`, or `TLI`for pin interrupt
   - sensitivity: edge sensitivity to set
-    - `LOW`                      : EXINT on low level. Warning: **can stall device on pin static low**
-    - `CHANGE`                   : EXINT on both edges
-    - `RISING`                   : EXINT/TLI on rising edge
-    - `FALLING`                  : EXINT/TLI on falling edge
+    - `LOW`                      : EXTI on low level. Warning: **can stall device on pin static low**
+    - `CHANGE`                   : EXTI on both edges
+    - `RISING`                   : EXTI/TLI on rising edge
+    - `FALLING`                  : EXTI/TLI on falling edge
 
 - output: 
   - none
@@ -83,8 +83,9 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 
 ## Notes and Warnings
 
-- to use EXINTs the respective pin must also be configured as input with interrupt via [pinMode()](pinMode) or [portMode()](portMode)
-- use port edge sensitivity `LOW` with care, e.g. disable in ISR. Else a pin with static low level can stall the device
+- before changing the edge sensitivity, globally disable interrupts via [noInterrupts()](noInterrupts). Re-enable them afterwards via [interrupts()](interrupts).
+- to use EXTIs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
+- use port edge sensitivity `LOW` with care, e.g. disable in ISR. Else a port pin with static low level can stall the device
 - xxx TLI  (correspond to `INT`pins in Arduino) only need to be 
 
 To **avoid damage**

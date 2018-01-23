@@ -4,6 +4,6 @@ which is available e.g. from Farnell (order number: 1775251).
 For hardware implementation details please refer to the board manual. 
 
 
-## Areas
+## Library
   - _empty_
 

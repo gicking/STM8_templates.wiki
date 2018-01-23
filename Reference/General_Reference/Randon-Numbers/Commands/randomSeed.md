@@ -86,7 +86,6 @@ Pseudo random number generator is (rudimentarity) randomized with ADC measuremen
 
 ## Notes and Warnings
 
-To **avoid damage**
 - for implementation details and limitations see compiler documentation for `srand()`
 
 
@@ -94,5 +93,4 @@ To **avoid damage**
 
   - [random()](random)
   - [randomIn()](randomIn)
-  - [map()](map)
 

@@ -19,6 +19,12 @@
     - install module [pySerial](http://pyserial.readthedocs.io) e.g. via `pip` command
   - if necessary, set execute permission for *.py files in project folders
   - configure your OS to launch *.py files on double-click
+  - if "STM8 Standard Peripheral Library" (SPL) is required
+    - download the sources from the [STMicro homepage](http://www.st.com)
+    - apply [this patch](https://github.com/gicking/STM8-SPL_SDCC_patch) for SDCC compatibility
+    - copy the content of _SPL_ folder "Library" into the _STM8_templates_ Library. Under Linux links work, under Windows a copy is required.
+    - SPL is published under a proprietary license. Thus assert that your projects using the SPL **do not violate the SPL license**
+    - SPL device headers are incompatible with the STM8 Template headers. Therefore, interface functions are required to avoid a conflic. Example projects are in `Projects/STM8_StdPeriphLib`
 
 
 ### Notes

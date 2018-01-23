@@ -74,7 +74,6 @@ Note that without random seed via [randomSeed()](randomSeed), the sequence is al
 
 ## Notes and Warnings
 
-To **avoid damage**
 - for implementation details and limitations see compiler documentation for `rand()`
 
 
@@ -82,5 +81,5 @@ To **avoid damage**
 
   - [randomSeed()](randomSeed)
   - [randomIn()](randomIn)
-  - [map()](map)
+
 

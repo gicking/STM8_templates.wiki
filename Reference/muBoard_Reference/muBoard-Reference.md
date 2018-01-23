@@ -4,6 +4,6 @@ developed at [Robert Bosch](https://www.bosch.com/) for validation of circuits a
 For hardware implementation details please contact the author. 
 
 
-## Areas
+## Library
   - [I2C LCD](I2C-LCD) Output on a 2x16 Display
 

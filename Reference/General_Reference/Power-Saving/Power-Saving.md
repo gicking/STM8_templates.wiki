@@ -1,11 +1,11 @@
-List of commands for activating the deifferent STM8 low-power modes. These allow battery powered operation
+List of commands for activating the different STM8 low-power modes. These allow battery powered operation
 with minimal power consumption. 
 
 The modes differ in possible wakeup sources, power consumption and start-up time. However,
 RAM content and register settings are preserved in all modes.
 
 Notes:
-  - power consumption during active phase can be reduced by lowering the system clock 
+  - power consumption during **active phase** can be reduced by lowering the system clock 
     or disabling unused peripherals. Both options are not yet supported by `STM8_templates`.
   - to avoid a stuck device, remember to enable the respective wake source prior to entering
     the low-power mode 
@@ -37,6 +37,6 @@ The actual current consumption depends on many details, like specific device, cl
 
 **Commands:**
 - [lowPower_Wait()](lowPower_Wait)
-- [lowPower_ActiveHalt()](lowPower_ActiveHalt)
+- [lowPower_HaltAWU()](lowPower_HaltAWU)
 - [lowPower_Halt()](lowPower_Halt)
-
+- [AWU_resetFlag()](AWU_resetFlag)
