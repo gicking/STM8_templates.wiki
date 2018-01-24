@@ -4,9 +4,10 @@
 
 # Description
 
-Macro to directly set the output state of an I/O pin.
+Set the output state of an I/O pin.
 
-If the pin has been configured as an `OUTPUT` with [`pinMode()`](pinMode), writing a state drives the corresponding pin voltage: Vdd for `HIGH`, 0V (ground) for `LOW`. 
+If the pin has been configured as an `OUTPUT` with [`pinMode()`](pinMode), setting a state drives the 
+corresponding pin voltage to Vdd for `HIGH` or 0V for `LOW`. 
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
@@ -23,14 +24,15 @@ Notes:
 
 ## Syntax
 
-pinSet(port, pin)
+pinSet(port, pin, state)
 
 
 ## Parameters
 
 - input: 
-  - port: port containing the pin you wish to set, e.g. `PORT_A`
-  - pin:  pin you wish to set (`pin0`..`pin7`)
+  - port:  port containing the pin you wish to set, e.g. `PORT_A`
+  - pin:   pin you wish to set (0...7)
+  - state: new pin state (`HIGH` or`LOW`; any non-zero value = `HIGH`)
 
 - output: 
   - none
@@ -38,7 +40,7 @@ pinSet(port, pin)
   
 ## Returns
 
-- register for setting pin state 
+- Nothing
 
 
 
@@ -52,14 +54,14 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, pin0, OUTPUT);  // set PD0 as output
+      pinMode(PORT_D, 0, OUTPUT);  // set PD0 as output
     }
 
     void loop()
     {
-      pinSet(PORT_D, pin0) = HIGH;    // set PD0 on
+      pinSet(PORT_D, 0, HIGH);     // set PD0 on
       delay(1000);                    // wait 1s
-      pinSet(PORT_D, pin0) = LOW;     // set PD0 off
+      pinSet(PORT_D, 0, LOW);      // set PD0 off
       delay(1000);                    // wait 1s
     }
 
@@ -68,7 +70,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Relevant Tutorial
 
-- [`General_Examples/Basic_Project`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Basic_Project)
+- [`General_Examples/Pin_Read_Write`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Read_Write)
 
 
 ## Notes and Warnings
@@ -83,9 +85,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
-  - [portSet()](portSet)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

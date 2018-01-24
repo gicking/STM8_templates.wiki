@@ -29,7 +29,7 @@ pinMode(port, pin, mode)
 
 - input: 
   - port: port containing the pin you wish to configure, e.g. `PORT_A`
-  - pin:  pin you wish to configure (`pin0`..`pin7`)
+  - pin:  pin you wish to configure (0...7)
   - mode: configuration to set
     - `INPUT`                    :  configure as input, float, no port interrupt
     - `INPUT_INTERRUPT`          :  configure as input, float, with port interrupt
@@ -59,14 +59,14 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, pin0, OUTPUT);  // set PD0 as output
+      pinMode(PORT_D, 0, OUTPUT);     // set PD0 as output
     }
 
     void loop()
     {
-      pinSet(PORT_D, pin0) = HIGH;    // set PD0 on
+      pinHigh(PORT_D, 0);             // set PD0 on
       delay(1000);                    // wait 1s
-      pinSet(PORT_D, pin0) = LOW;     // set PD0 off
+      pinLow(PORT_D, 0);              // set PD0 off
       delay(1000);                    // wait 1s
     }
 
@@ -80,7 +80,9 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Notes and Warnings
 
-- `pinMode()` does for a single port pin, what `portMode()` does for all 8 port pins. Advantage is a more simple API with one parameter instead of three bitmasks
+- `pinMode()` does for a single port pin, what [portMode()](portMode) does for all 8 port pins. 
+Advantage is a more simple API with one parameter instead of three bitmasks.
+Disadvantage is that only one pin can be configured at any time.
 
 EXINT specific:
 - after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configEdgeExint()](configEdgeExint)
@@ -95,10 +97,15 @@ To **avoid damage**
 ## See also
 
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

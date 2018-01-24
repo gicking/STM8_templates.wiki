@@ -1,16 +1,17 @@
 <!--- ---------------------  --->
-<!--- portSet() description  --->
+<!--- pinHigh() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Macro to directly set the output states of all 8 pins of an I/O port simultaneously. This allows fast write access e.g. for parallel interfaces. 
+Set the output state of an I/O pin to high (= 3.3V or 5V, depending on supply).
 
-For all port pins, which have been configured as an `OUTPUT` with [`pinMode()`](pinMode), writing a state drives the corresponding pin voltage: Vdd for `HIGH`, 0V (ground) for `LOW`. 
+If the pin has been configured as an `OUTPUT` via [pinMode()](pinMode) or [portMode()](portMode), 
+this command drives the pin voltage to high. 
 
 Notes:
-  - after reset all I/O port pins are configured as `INPUT`
-  - for port pins configured as `INPUT*`, `portSet()` has no effect.
+  - after reset all I/O pins are configured as `INPUT`
+  - if a pin is configured as `INPUT*`, `pinHigh()` has no effect.
 
 
 ## Inclusion
@@ -23,13 +24,14 @@ Notes:
 
 ## Syntax
 
-portSet(port)
+pinLow(port, pin)
 
 
 ## Parameters
 
 - input: 
-  - port: port you wish to set, e.g. `PORT_A`
+  - port: port containing the pin you wish to set, e.g. `PORT_A`
+  - pin:  pin you wish to set (0..7)
 
 - output: 
   - none
@@ -37,12 +39,13 @@ portSet(port)
   
 ## Returns
 
-- register for setting port pin states 
+- Nothing
+
 
 
 ## Example Code
 
-The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7` to input, pull-up, no interrupt. Then toggle all output port pins `HIGH` and `LOW` with 1s delay.
+The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggles it `HIGH` and `LOW` with 1s delay.
 
 <!--- start indent with 4 spaces for formating as code  --->
 
@@ -50,15 +53,14 @@ The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7`
 
     void setup()
     {
-      // set PD0..3 to output/push-pull/fast, and  
-      portMode(PORT_D, 0b00001111, 0b11111111, 0b00001111);
+      pinMode(PORT_D, 0, OUTPUT);     // set PD0 as output
     }
 
     void loop()
     {
-      portSet(PORT_D) = 0b11111111;   // set PD0..3 on, others don't care
+      pinHigh(PORT_D, 0);             // set PD0 on
       delay(1000);                    // wait 1s
-      portSet(PORT_D) = 0b00000000;   // set PD0..3 off, others don't care
+      pinLow(PORT_D, 0);              // set PD0 off
       delay(1000);                    // wait 1s
     }
 
@@ -67,7 +69,7 @@ The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7`
 
 ## Relevant Tutorial
 
-- _tbd_
+- [`General_Examples/Minimal-C`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Minimal-C)
 
 
 ## Notes and Warnings
@@ -82,9 +84,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

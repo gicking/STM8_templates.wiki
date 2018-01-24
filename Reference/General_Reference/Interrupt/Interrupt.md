@@ -35,7 +35,7 @@ Declaring `PORTE_ISR` is done by `#define USE_PORTE_ISR` in `config.h` (plus man
     void setup()
     {
       noInterrupts();
-      pinMode(PORT_E, pin5, INPUT_PULLUP_INTERRUPT);
+      pinMode(PORT_E, 5, INPUT_PULLUP_INTERRUPT);
       configExintEdge(PORT_E, FALLING);
       interrupts(); 
     }

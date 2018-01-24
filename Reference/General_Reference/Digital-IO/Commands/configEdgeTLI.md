@@ -53,14 +53,14 @@ The below code counts the number of falling edges on TLI pin PD7 (without deboun
     
     ISR_HANDLER(TLI_ISR, __TLI_VECTOR__)
     {
-      count++
+      count++;
     }
     
     void setup()
     {
       noInterrupts();
       configEdgeTLI(FALLING);
-      pinMode(PORT_D, pin7, INPUT_PULLUP_INTERRUPT);
+      pinMode(PORT_D, 7, INPUT_PULLUP_INTERRUPT);
       interrupts(); 
     }
 
@@ -92,9 +92,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
 

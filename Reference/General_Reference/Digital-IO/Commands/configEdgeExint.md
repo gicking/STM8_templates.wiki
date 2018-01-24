@@ -55,16 +55,15 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 
     uint16_t   count=0;
     
-    ISR_HANDLER(PORTE_ISR, __PORTE_VECTOR__)
-    {
-      count++
+    ISR_HANDLER(PORTE_ISR, __PORTE_VECTOR__) {
+      count++;
     }
     
     void setup()
     {
       noInterrupts();
       configEdgeExint(PORT_E, FALLING);
-      pinMode(PORT_E, pin5, INPUT_PULLUP_INTERRUPT);
+      pinMode(PORT_E, 5, INPUT_PULLUP_INTERRUPT);
       interrupts(); 
     }
 
@@ -97,9 +96,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeTLI()](configEdgeTLI)
 

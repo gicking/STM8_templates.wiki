@@ -47,11 +47,11 @@ The below code toggles pin PD0 every 500ms.
     #include "main_general.h"
     
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
+      pinMode(PORT_D, 0, OUTPUT);
     }
 
     void loop() {
-      pinSet(PORT_D, pin0) ^= 1;
+      pinOutputReg(PORT_D, pin0) ^= 1;
       delay(500);
     }
     

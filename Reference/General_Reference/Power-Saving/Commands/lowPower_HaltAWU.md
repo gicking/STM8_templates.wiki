@@ -52,12 +52,12 @@ The below function toggles pin PD0 every second with minimal power consumption.
     }
 
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
+      pinMode(PORT_D, 0, OUTPUT);
     }
     
     void loop() {
-      pinSet(PORT_D, pin0) ^= 1;
       lowPower_HaltAWU(1000);
+      pinToggle(PORT_D, 0);
     }
 
 <!--- end indent  --->

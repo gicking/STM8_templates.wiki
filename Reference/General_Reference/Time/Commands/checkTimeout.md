@@ -51,14 +51,14 @@ The below code realizes a (very) simple scheduler using a timout clock.
     #include "timeout.h"
     
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
+      pinMode(PORT_D, 0, OUTPUT);
       setTimeout(0, 123);
     }
 
     void loop() {
       if (checkTimeout(0)) {
         setTimeout(0, 123);
-        pinSet(PORT_D, pin0) ^= 1;
+        pinOutputReg(PORT_D, pin0) ^= 1;
       }
     }
     

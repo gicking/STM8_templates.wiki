@@ -48,12 +48,12 @@ The below code toggles pin PD0 every few NOPs without interrupts (blocking).
     #include "main_general.h"
     
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
-	  noInterrupts();
+      pinMode(PORT_D, 0, OUTPUT);
+	    noInterrupts();
     }
 
     void loop() {
-      pinSet(PORT_D, pin0) ^= 1;
+      pinOutputReg(PORT_D, pin0) ^= 1;
       sw_delayNOP(5);
     }
     

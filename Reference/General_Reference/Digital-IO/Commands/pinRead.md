@@ -4,7 +4,7 @@
 
 # Description
 
-Macro to directly read the input state of an I/O pin.
+Read the input state of an I/O pin.
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
@@ -28,7 +28,7 @@ pinRead(port, pin)
 
 - input: 
   - port: port containing the pin you wish to read, e.g. `PORT_D`
-  - pin:  pin you wish to read (`pin0`..`pin7`)
+  - pin:  pin you wish to read (0..7)
 
 - output: 
   - none
@@ -36,7 +36,7 @@ pinRead(port, pin)
   
 ## Returns
 
-- register for reading pin input state 
+- logic input state of pin
 
 
 ## Example Code
@@ -51,16 +51,16 @@ The below code mirrors pin `PE5` (=`io_1` on _muBoard_) to pin `PH3` (=red LED o
     void setup()
     {
       // configure PE5 as input with pull-up
-      pinMode(PORT_E, pin5, INPUT_PULLUP);
+      pinMode(PORT_E, 5, INPUT_PULLUP);
       
       // configure PH3 (=red LED on muBoard) as output
-      pinMode(PORT_H, pin3, OUTPUT);
+      pinMode(PORT_H, 3, OUTPUT);
     }
 
     void loop()
     {
       // mirror pin PE5 to pin PH3
-      pinSet(PORT_H, pin3) = pinRead(PORT_E, pin5);
+      pinSet(PORT_H,3, pinRead(PORT_E,5));
     }
 
 <!--- end indent  --->
@@ -83,9 +83,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

@@ -53,15 +53,15 @@ with long [delay()](delay) in `loop()`.
     #include "timeout.h"
     
     void toggle(void) {
-	  static uint16_t count = 0;
-	  pinSet(PORT_D, pin0) ^= 1;
-	  if (++count == 5000)
-		detachInterruptMillis();
-	}
+	    static uint16_t count = 0;
+	    pinOutputReg(PORT_D, pin0) ^= 1;
+	    if (++count == 5000)
+		    detachInterruptMillis();
+	  }
 	
-	void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
-	  attachInterruptMillis(toggle);
+	  void setup() {
+      pinMode(PORT_D, 0, OUTPUT);
+	    attachInterruptMillis(toggle);
     }
 
     void loop() {

@@ -52,14 +52,14 @@ The below code realizes a (very) simple scheduler using a a stopwatch.
     #include "stopwatch.h"
     
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
+      pinMode(PORT_D, 0, OUTPUT);
       startStopwatch(0);
     }
 
     void loop() {
       if (getStopwatch(0) >= 123) {
         startStopwatch(0);
-        pinSet(PORT_D, pin0) ^= 1;
+        pinOutputReg(PORT_D, pin0) ^= 1;
       }
     }
     

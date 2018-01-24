@@ -1,14 +1,15 @@
 <!--- ---------------------  --->
-<!--- portRead() description  --->
+<!--- portInputReg() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Macro to directly read the input states of all 8 pins of an I/O port simultaneously. This allows fast read access e.g. for parallel interfaces. 
+Direct read access to the port input state register. This allows fast read access e.g. for parallel interfaces. 
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
-  - if a pin has been configured as an `OUTPUT` via [`pinMode()`](pinMode), reading a state different from the state set with `pinSet()` indicates a too high sink or source current (see below "Notes and Warnings")
+  - if a pin has been configured as an `OUTPUT` via [`pinMode()`](pinMode), reading a state different from the 
+    set state indicates a too high sink or source current (see below "Notes and Warnings")
 
 
 ## Inclusion
@@ -21,7 +22,7 @@ Notes:
 
 ## Syntax
 
-portRead(port)
+portInputReg(port)
 
 
 ## Parameters
@@ -50,7 +51,7 @@ The below code mirrors the 8 input pins `PE0..7` to `PH0..7`.
     void setup()
     {
       // configure port E as input float, no interrupt  
-      portMode(PORT_E, 0b11111111, 0b11111111, 0b11111111);
+      portMode(PORT_E, 0b00000000, 0b00000000, 0b00000000);
 
       // configure port H as output, push-pull, fast  
       portMode(PORT_H, 0b11111111, 0b11111111, 0b11111111);
@@ -59,7 +60,7 @@ The below code mirrors the 8 input pins `PE0..7` to `PH0..7`.
     void loop()
     {
       // mirror port PE to port PH
-      portSet(PORT_H) = portRead(PORT_E);
+      portOutputReg(PORT_H) = portInputReg(PORT_E);
     }
 
 <!--- end indent  --->
@@ -82,9 +83,14 @@ To **avoid damage**
 
   - [pinMode()](pinMode)
   - [portMode()](portMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
   - [pinRead()](pinRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

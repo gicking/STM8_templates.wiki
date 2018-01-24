@@ -52,13 +52,15 @@ The below function counts number of falling edges on pin PE5 in low-power mode.
 
     void setup() {
       noInterrupts();
-      pinMode(PORT_E, pin5, INPUT_PULLUP_INTERRUPT);
+      pinMode(PORT_E, 5, INPUT_PULLUP_INTERRUPT);
       configExintEdge(PORT_E, FALLING);
       interrupts();
+      pinMode(PORT_D, 0, OUTPUT);
     }
     
     void loop() {
       lowPower_Wait();
+      pinToggle(PORT_D, 0);
     }
 
 <!--- end indent  --->

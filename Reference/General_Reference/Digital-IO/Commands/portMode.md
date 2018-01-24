@@ -44,7 +44,8 @@ portMode(port,dir,cr1, cr2)
 
 ## Example Code
 
-The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7` to input, pull-up, no interrupt. Then toggle all output port pins `HIGH` and `LOW` with 1s delay.
+The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7` to input, pull-up, no interrupt. 
+Then toggle all output port pins `HIGH` and `LOW` with 1s delay.
 
 <!--- start indent with 4 spaces for formating as code  --->
 
@@ -58,10 +59,10 @@ The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7`
 
     void loop()
     {
-      portSet(PORT_D) = 0b11111111;   // set PD0..3 on, others don't care
-      delay(1000);                    // wait 1s
-      portSet(PORT_D) = 0b00000000;   // set PD0..3 off, others don't care
-      delay(1000);                    // wait 1s
+      portOutputReg(PORT_D) = 0b11111111;   // set PD0..3 on, others don't care
+      delay(1000);                          // wait 1s
+      portOutputReg(PORT_D) = 0b00000000;   // set PD0..3 off, others don't care
+      delay(1000);                          // wait 1s
     }
 
 <!--- end indent  --->
@@ -74,7 +75,9 @@ The below code makes pins `PD0..3` to output, push-pull, fast, and pins `PD4..7`
 
 ## Notes and Warnings
 
-- `portMode()` does for a complete 8-pin port, what `pinMode()` does for a single port pin. Disadvantage is a more complex API with three bitmasks instead of one parameter
+- `portMode()` does for a complete 8-pin port, what [pinMode()](pinMode) does for a single port pin. 
+Advantage is that all 8 port pinscan be configured with one command.
+Disadvantage is a more complex API with three bitmasks instead of one parameter.
 
 EXINT specific:
 - after reset the edge sensitivity of all EXINT ports is `LOW`. If a pin is static low when configured as input with interrupt, this will stall the device. Therefore set the edge sensitivity first via [configEdgeExint()](configEdgeExint)
@@ -89,10 +92,15 @@ To **avoid damage**
 ## See also
 
   - [pinMode()](pinMode)
+  - [pinLow()](pinLow)
+  - [pinHigh()](pinHigh)
+  - [pinToggle()](pinToggle)
   - [pinSet()](pinSet)
-  - [portSet()](portSet)
   - [pinRead()](pinRead)
-  - [portRead()](portRead)
+  - [pinOutputReg()](pinOutputReg)
+  - [pinInputReg()](pinInputReg)
+  - [portOutputReg()](portOutputReg)
+  - [portInputReg()](portInputReg)
   - [configEdgeExint()](configEdgeExint)
   - [configEdgeTLI()](configEdgeTLI)
 

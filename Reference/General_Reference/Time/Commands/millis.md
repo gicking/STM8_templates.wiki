@@ -49,7 +49,7 @@ The below code toggles pin PD0 every 500ms (non-blocking).
     #include "timeout.h"
     
     void setup() {
-      pinMode(PORT_D, pin0, OUTPUT);
+      pinMode(PORT_D, 0, OUTPUT);
     }
 
     void loop() {
@@ -57,7 +57,7 @@ The below code toggles pin PD0 every 500ms (non-blocking).
         clearFlagMilli();
         if ((millis()%500) != 0) {  // every 500ms
           clearFlagMilli()
-          pinSet(PORT_D, pin0) ^= 1;
+          pinOutputReg(PORT_D, pin0) ^= 1;
         }
       }
     }

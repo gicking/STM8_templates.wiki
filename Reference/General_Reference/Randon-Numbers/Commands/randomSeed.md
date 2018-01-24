@@ -54,10 +54,10 @@ Pseudo random number generator is (rudimentarity) randomized with ADC measuremen
         
     void setup()
     {
-      pinMode(PORT_H, pin2, OUTPUT);        // set PH2 as output
+      pinMode(PORT_H, 2, OUTPUT);        // set PH2 as output
  
       // randomize random number generator (VERY rudimentary)
-      pinMode(PORT_B, pin0, INPUT);         // configure ADC0(=PB0) as input float
+      pinMode(PORT_B, 0, INPUT);         // configure ADC0(=PB0) as input float
       ADC2_init(ADC_SINGLE_SHOT);           // configure ADC2 for single measurement
       randomSeed(ADC2_measure_single(0));
 
@@ -65,11 +65,8 @@ Pseudo random number generator is (rudimentarity) randomized with ADC measuremen
 
     void loop()
     {
-      static uint8_t state=0;
-      
       // toggle PD0
-      pinSet(PORT_H, pin2) = state;
-      state = !state;
+      pinToggle(PORT_D, 0);
 
       // wait random delay within 50..200ms
       delay(randomIn(50, 200));

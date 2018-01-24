@@ -6,10 +6,15 @@ All below commands are auto-loaded in Arduino-like projects, i.e. which include 
 ## Commands
 - [pinMode()](pinMode)
 - [portMode()](portMode)
+- [pinLow()](pinLow)
+- [pinHigh()](pinHigh)
+- [pinToggle()](pinToggle)
 - [pinSet()](pinSet)
-- [portSet()](portSet)
 - [pinRead()](pinRead)
-- [portRead()](portRead)
+- [pinOutputReg()](pinOutputReg)
+- [pinInputReg()](pinInputReg)
+- [portOutputReg()](portOutputReg)
+- [portInputReg()](portInputReg)
 - [configEdgeExint()](configEdgeExint)
 - [configEdgeTLI()](configEdgeTLI)
 
