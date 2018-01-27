@@ -24,13 +24,13 @@ Notes:
 
 ## Syntax
 
-pinToggle(port, pin)
+pinToggle(pPort, pin)
 
 
 ## Parameters
 
 - input: 
-  - port: port containing the pin you wish to toggle, e.g. `PORT_A`
+  - pPort:  address of port to set, e.g. `&PORT_A`
   - pin:  pin you wish to set (0..7)
 
 - output: 
@@ -53,12 +53,12 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, 0, OUTPUT);     // set PD0 as output
+      pinMode(&PORT_D, 0, OUTPUT);    // set PD0 as output
     }
 
     void loop()
     {
-      pinToggle(PORT_D, 0);           // toggle PD0 state
+      pinToggle(&PORT_D, 0);          // toggle PD0 state
       delay(1000);                    // wait 1s
     }
 
@@ -67,7 +67,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Relevant Tutorial
 
-- [`General_Examples/Minimal-C`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Minimal-C)
+- [General_Examples/Minimal-C](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Minimal-C)
 
 
 ## Notes and Warnings

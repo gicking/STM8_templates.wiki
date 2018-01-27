@@ -1,23 +1,24 @@
 <!--- ---------------------  --->
-<!--- SW_RESET description  --->
+<!--- reset() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Reset the STM8 via the watchdog module. Is useful e.g. for entering bootloader after a command via serial interface. 
+Reset the STM8 using the watchdog module `WWDG`. See reference manual for details. May be useful to
+activate option bytes which are only read during the controller startup (for example see [beep()](beep))
 
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `stm8as.h`
+- defined in `misc.h`
 - auto-loaded in `main_general.h`
 - no `#define` required
 
 
 ## Syntax
 
-SW_RESET
+reset()
 
 
 ## Parameters
@@ -37,18 +38,21 @@ SW_RESET
 
 ## Example Code
 
-The below code performs cyclic resets every 5 seconds.
+The below code triggers a reset when pin `PE5` is low.
 
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"    // board-independent main
 
-    void setup() {  
-      delay(5000);
-      SW_RESET;
+    void setup() {
+      pinMode(&PORT_E, 5, INPUT_PULLUP);
+      sw_delay(100);
     }
-    
-    void loop() { }
+
+    void loop() {
+      if (pinRead(&PORT_E,5) == 0)
+        reset();
+    }
     
 <!--- end indent  --->
 
@@ -60,8 +64,5 @@ The below code performs cyclic resets every 5 seconds.
 
 ## See also
 
-  - [NOP](NOP)
-  - [TRIGGER_TRAP](TRIGGER_TRAP)
-  - [WAIT_FOR_INTERRUPT](WAIT_FOR_INTERRUPT)
-  - [ENTER_HALT](ENTER_HALT)
+  - none
 

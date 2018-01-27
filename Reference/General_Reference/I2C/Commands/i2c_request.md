@@ -73,7 +73,7 @@ as I2C slave using example "Wire/slave sender".
 
 ## Relevant Tutorial
 
-- [`muBoard_Examples/I2C_read`](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_read)
+- [muBoard_Examples/I2C_read](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_read)
 
 
 ## Notes and Warnings

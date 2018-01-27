@@ -4,10 +4,12 @@
 
 # Description
 
-Function to set the edge sensitivity for the top level pin interrupt (TLI). Note that, in contrast to port interrupts, a TLI acts only on one pin.
+Function to set the edge sensitivity for the top level pin interrupt (TLI). 
+Note that, in contrast to port interrupts, a TLI acts only on one pin.
 
 Notes:
-  - to enable the TLI interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
+  - to enable the TLI interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` 
+    via [pinMode()](pinMode) or [portMode()](portMode)
 
 
 ## Inclusion
@@ -21,7 +23,7 @@ Notes:
 
 ## Syntax
 
-configEdgeTLI(port, sensitivity);
+configEdgeTLI(sensitivity);
 
 
 ## Parameters
@@ -60,7 +62,7 @@ The below code counts the number of falling edges on TLI pin PD7 (without deboun
     {
       noInterrupts();
       configEdgeTLI(FALLING);
-      pinMode(PORT_D, 7, INPUT_PULLUP_INTERRUPT);
+      pinMode(&PORT_D, 7, INPUT_PULLUP_INTERRUPT);
       interrupts(); 
     }
 
@@ -74,7 +76,7 @@ The below code counts the number of falling edges on TLI pin PD7 (without deboun
 
 ## Relevant Tutorial
 
-- [`General_Examples/Pin_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Interrupt)
+- [General_Examples/Pin_Interrupt](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Interrupt)
 
 
 ## Notes and Warnings

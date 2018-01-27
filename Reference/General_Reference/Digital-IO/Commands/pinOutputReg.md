@@ -6,7 +6,7 @@
 
 Direct write access to the pin output state register.
 
-If the pin has been configured as an `OUTPUT` with [`pinMode()`](pinMode), writing a state drives 
+If the pin has been configured as an `OUTPUT` with [pinMode()](pinMode), writing a state drives 
 the corresponding pin voltage: Vdd for `HIGH`, 0V (ground) for `LOW`. 
 
 Notes:
@@ -24,14 +24,14 @@ Notes:
 
 ## Syntax
 
-pinOutputReg(port, pin)
+pinOutputReg(pPort, pin)
 
 
 ## Parameters
 
 - input: 
-  - port: port containing the pin you wish to set, e.g. `PORT_A`
-  - pin:  pin you wish to set (`pin0`..`pin7`)
+  - pPort:  address of port to set, e.g. `&PORT_A`
+  - pin:  pin **name** you wish to set (`pin0`..`pin7`)
 
 - output: 
   - none
@@ -53,14 +53,14 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, 0, OUTPUT);           // set PD0 as output
+      pinMode(&PORT_D, 0, OUTPUT);           // set PD0 as output
     }
 
     void loop()
     {
-      pinOutputReg(PORT_D, pin0) = HIGH;    // set PD0 on
+      pinOutputReg(&PORT_D, pin0) = HIGH;   // set PD0 on
       delay(1000);                          // wait 1s
-      pinOutputReg(PORT_D, pin0) = LOW;     // set PD0 off
+      pinOutputReg(&PORT_D, pin0) = LOW;    // set PD0 off
       delay(1000);                          // wait 1s
     }
 
@@ -69,7 +69,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Relevant Tutorial
 
-- [`General_Examples/Basic_Project`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Basic_Project)
+- [General_Examples/Basic_Project](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Basic_Project)
 
 
 ## Notes and Warnings

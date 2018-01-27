@@ -49,13 +49,13 @@ Note that without random seed via [randomSeed()](randomSeed), the sequence is al
         
     void setup()
     {
-      pinMode(PORT_D, 0, OUTPUT);        // configure PD0 as output
+      pinMode(&PORT_D, 0, OUTPUT);        // configure PD0 as output
     }
 
     void loop()
     {
       // toggle PD0
-      pinToggle(PORT_D, 0);
+      pinToggle(&PORT_D, 0);
 
       // wait random delay between 50..200ms
       delay(50 + random() % 150);

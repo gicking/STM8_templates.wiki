@@ -50,11 +50,11 @@ The below code toggles pin PD0 every 100us (blocking).
     #include "main_general.h"
     
     void setup() {
-      pinMode(PORT_D, 0, OUTPUT);
+      pinMode(&PORT_D, 0, OUTPUT);
     }
 
     void loop() {
-      pinOutputReg(PORT_D, pin0) ^= 1;
+      pinOutputReg(&PORT_D, pin0) ^= 1;
       sw_delayMicroseconds(100);
     }
     

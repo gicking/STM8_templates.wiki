@@ -1,14 +1,14 @@
 <!--- ---------------------  --->
-<!--- lowPower_HaltAWU() description  --->
+<!--- AWU_resetFlag() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Enter the STM8 `HALT` low-power mode with auto-wake (AWU) enabled. In this mode the CPU clock and all peripherals (except AWU) are stopped, main regulator is disabled and flash is put to sleep mode. In contrast to [lowPower_Halt()](lowPower_Halt) the AWU is active and configured as wake source. Consequence:
-  - AWU or external pin interrupts can wake the device
-  - current consumption is in the (medium) uA range
+Reset auto-wakeup (AWU) flag after wake from STM8 "Active Halt" mode. Note that resetting this flag is mandatory (see example)! 
 
-Note that resetting this flag via [AWU_resetFlag()](AWU_resetFlag) is mandatory (see example)! 
+The AWU feature is very useful for battery-powered devices which need to
+perform regular tasks at low power consumption. 
+
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
@@ -21,13 +21,13 @@ Note that resetting this flag via [AWU_resetFlag()](AWU_resetFlag) is mandatory 
 
 ## Syntax
 
-lowPower_HaltAWU(ms)
+AWU_resetFlag()
 
 
 ## Parameters
 
 - input: 
-  - ms: duration of sleep phase in milliseconds. Maximum duration is 30s
+  - none
   
 - output: 
   - none
@@ -52,12 +52,12 @@ The below function toggles pin PD0 every second with minimal power consumption.
     }
 
     void setup() {
-      pinMode(PORT_D, 0, OUTPUT);
+      pinMode(&PORT_D, 0, OUTPUT);
     }
     
     void loop() {
       lowPower_HaltAWU(1000);
-      pinToggle(PORT_D, 0);
+      pinToggle(&PORT_D, 0);
     }
 
 <!--- end indent  --->
@@ -65,7 +65,7 @@ The below function toggles pin PD0 every second with minimal power consumption.
 
 ## Relevant Tutorial
 
-- [`General_Examples/Power_Saving_Modes`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Power_Saving_Modes)
+- [Other_Examples/Power_Saving_Modes](https://github.com/gicking/STM8_templates/tree/master/Projects/Other_Examples/Power_Saving_Modes)
 
 
 ## Notes and Warnings
@@ -78,8 +78,6 @@ The below function toggles pin PD0 every second with minimal power consumption.
 
 ## See also
 
-  - [lowPower_Wait()](lowPower_Wait)
-  - [lowPower_Halt()](lowPower_Halt)
-  - [AWU_resetFlag()](AWU_resetFlag)
+  - [lowPower_HaltAWU()](lowPower_HaltAWU)
 
 

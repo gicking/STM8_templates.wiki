@@ -8,7 +8,7 @@ Direct read access to the port input state register. This allows fast read acces
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
-  - if a pin has been configured as an `OUTPUT` via [`pinMode()`](pinMode), reading a state different from the 
+  - if a pin has been configured as an `OUTPUT` via [pinMode()](pinMode), reading a state different from the 
     set state indicates a too high sink or source current (see below "Notes and Warnings")
 
 
@@ -22,13 +22,13 @@ Notes:
 
 ## Syntax
 
-portInputReg(port)
+portInputReg(pPort)
 
 
 ## Parameters
 
 - input: 
-  - port: port you wish to read, e.g. `PORT_D`
+  - pPort: address of port you wish to read, e.g. `&PORT_D`
 
 - output: 
   - none
@@ -51,16 +51,16 @@ The below code mirrors the 8 input pins `PE0..7` to `PH0..7`.
     void setup()
     {
       // configure port E as input float, no interrupt  
-      portMode(PORT_E, 0b00000000, 0b00000000, 0b00000000);
+      portMode(&PORT_E, 0b00000000, 0b00000000, 0b00000000);
 
       // configure port H as output, push-pull, fast  
-      portMode(PORT_H, 0b11111111, 0b11111111, 0b11111111);
+      portMode(&PORT_H, 0b11111111, 0b11111111, 0b11111111);
     }
 
     void loop()
     {
       // mirror port PE to port PH
-      portOutputReg(PORT_H) = portInputReg(PORT_E);
+      portOutputReg(&PORT_H) = portInputReg(&PORT_E);
     }
 
 <!--- end indent  --->

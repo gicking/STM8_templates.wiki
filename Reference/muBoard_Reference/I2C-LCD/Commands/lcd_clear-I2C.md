@@ -70,7 +70,7 @@ The below code prints "hello world" to both LCD lines.
 
 ## Relevant Tutorial
 
-- [`muBoard_Examples/I2C_LCD-Display`](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_LCD-Display)
+- [muBoard_Examples/I2C_LCD-Display](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_LCD-Display)
 
 
 ## See also

@@ -6,7 +6,7 @@
 
 Direct write access to the port output state register. This allows fast write access e.g. for parallel interfaces. 
 
-For all port pins, which have been configured as an `OUTPUT` with [`pinMode()`](pinMode), writing a state drives the corresponding pin voltage: Vdd for `HIGH`, 0V (ground) for `LOW`. 
+For all port pins, which have been configured as an `OUTPUT` with [pinMode()](pinMode), writing a state drives the corresponding pin voltage: Vdd for `HIGH`, 0V (ground) for `LOW`. 
 
 Notes:
   - after reset all I/O port pins are configured as `INPUT`
@@ -23,13 +23,13 @@ Notes:
 
 ## Syntax
 
-portOutputReg(port)
+portOutputReg(pPort)
 
 
 ## Parameters
 
 - input: 
-  - port: port you wish to set, e.g. `PORT_A`
+  - pPort: address of port you wish to set, e.g. `&PORT_D`
 
 - output: 
   - none
@@ -52,14 +52,12 @@ no interrupt. Then toggle all output port pins `HIGH` and `LOW` with 1s delay.
     void setup()
     {
       // set PD0..3 to output/push-pull/fast, and  
-      portMode(PORT_D, 0b00001111, 0b11111111, 0b00001111);
+      portMode(&PORT_D, 0b00001111, 0b11111111, 0b00001111);
     }
 
     void loop()
     {
-      portOutputReg(PORT_D) = 0b11111111;   // set PD0..3 on, others don't care
-      delay(1000);                          // wait 1s
-      portOutputReg(PORT_D) = 0b00000000;   // set PD0..3 off, others don't care
+      portOutputReg(&PORT_D) ^= 0b1111111;  // toggle PD0..3, others are inputs -> don't care
       delay(1000);                          // wait 1s
     }
 

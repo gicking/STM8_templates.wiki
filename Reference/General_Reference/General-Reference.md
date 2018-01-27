@@ -11,8 +11,6 @@ List of general commands for all STM8. These are loosely based on [Arduino](http
   - [Random Number](Randon-Numbers) Generation
   - [Bits and Bytes](Bits-and-Bytes) Manipulation
   - [Interrupt](Interrupt) Handling
-  - [Misc](Misc) Low-Level Commands
   - [Console](Console) Input and Output
   - [I2C](I2C) Communication
-  - [Power Saving](Power-Saving) Modes
 

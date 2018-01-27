@@ -47,11 +47,11 @@ The below code toggles pin PD0 every 500ms.
     #include "main_general.h"
     
     void setup() {
-      pinMode(PORT_D, 0, OUTPUT);
+      pinMode(&PORT_D, 0, OUTPUT);
     }
 
     void loop() {
-      pinOutputReg(PORT_D, pin0) ^= 1;
+      pinOutputReg(&PORT_D, pin0) ^= 1;
       delay(500);
     }
     
@@ -60,7 +60,7 @@ The below code toggles pin PD0 every 500ms.
 
 ## Relevant Tutorial
 
-- [`STM8S_Discovery_Examples/Basic_Projecs`](https://github.com/gicking/STM8_templates/tree/master/Projects/STM8S_Discovery_Examples/Basic_Projecs)
+- [STM8S_Discovery_Examples/Basic_Projecs](https://github.com/gicking/STM8_templates/tree/master/Projects/STM8S_Discovery_Examples/Basic_Projecs)
 
 
 ## Notes and Warnings

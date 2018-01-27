@@ -22,15 +22,15 @@ Notes:
 
 ## Syntax
 
-pinMode(port, pin, mode)
+pinMode(pPort, pin, mode)
 
 
 ## Parameters
 
 - input: 
-  - port: port containing the pin you wish to configure, e.g. `PORT_A`
-  - pin:  pin you wish to configure (0...7)
-  - mode: configuration to set
+  - pPort: address of port to configure, e.g. `&PORT_A`
+  - pin:   pin you wish to configure (0...7)
+  - mode:  configuration to set
     - `INPUT`                    :  configure as input, float, no port interrupt
     - `INPUT_INTERRUPT`          :  configure as input, float, with port interrupt
     - `INPUT_PULLUP`             :  configure as input, pull-up, no port interrupt
@@ -59,14 +59,14 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, 0, OUTPUT);     // set PD0 as output
+      pinMode(&PORT_D, 0, OUTPUT);    // set PD0 as output
     }
 
     void loop()
     {
-      pinHigh(PORT_D, 0);             // set PD0 on
+      pinHigh(&PORT_D, 0);            // set PD0 on
       delay(1000);                    // wait 1s
-      pinLow(PORT_D, 0);              // set PD0 off
+      pinLow(&PORT_D, 0);             // set PD0 off
       delay(1000);                    // wait 1s
     }
 
@@ -75,7 +75,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Relevant Tutorial
 
-- [`General_Examples/Basic_Project`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Basic_Project)
+- [General_Examples/Basic_Project](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Basic_Project)
 
 
 ## Notes and Warnings

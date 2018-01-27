@@ -8,8 +8,9 @@ Direct read access to the pin input state register.
 
 Notes:
   - after reset all I/O pins are configured as `INPUT`
-  - if a pin has been configured as an `OUTPUT` via [`pinMode()`](pinMode), reading a state different 
+  - if a pin has been configured as an `OUTPUT` via [pinMode()](pinMode), reading a state different 
     from the set state indicates a too high sink or source current (see below "Notes and Warnings")
+  - in contrast to "normal" pin functions, e
 
 
 ## Inclusion
@@ -22,14 +23,14 @@ Notes:
 
 ## Syntax
 
-pinInputReg(port, pin)
+pinInputReg(pPort, pin)
 
 
 ## Parameters
 
 - input: 
-  - port: port containing the pin you wish to read, e.g. `PORT_D`
-  - pin:  pin you wish to read (`pin0`..`pin7`)
+  - pPort:  address of port to read, e.g. `&PORT_A`
+  - pin:  pin **name** you wish to read (`pin0`..`pin7`)
 
 - output: 
   - none
@@ -52,16 +53,16 @@ The below code mirrors pin `PE5` (=`io_1` on _muBoard_) to pin `PH3` (=red LED o
     void setup()
     {
       // configure PE5 as input with pull-up
-      pinMode(PORT_E, 5, INPUT_PULLUP);
+      pinMode(&PORT_E, 5, INPUT_PULLUP);
       
       // configure PH3 (=red LED on muBoard) as output
-      pinMode(PORT_H, 3, OUTPUT);
+      pinMode(&PORT_H, 3, OUTPUT);
     }
 
     void loop()
     {
       // mirror pin PE5 to pin PH3
-      pinOutputReg(PORT_H, pin3) = pinInputReg(PORT_E, pin5);
+      pinOutputReg(&PORT_H, pin3) = pinInputReg(&PORT_E, pin5);
     }
 
 <!--- end indent  --->
@@ -69,7 +70,7 @@ The below code mirrors pin `PE5` (=`io_1` on _muBoard_) to pin `PH3` (=red LED o
 
 ## Relevant Tutorial
 
-- [`General_Examples/Pin_Read_Write`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Read_Write)
+- [General_Examples/Pin_Read_Write](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Read_Write)
 
 
 ## Notes and Warnings

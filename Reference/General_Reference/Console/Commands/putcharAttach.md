@@ -63,7 +63,7 @@ The below code preiodically prints the time via UART and `putchar()` / `printf()
 
 ## Relevant Tutorial
 
-- [`General_Examples/Printf_UART`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Printf_UART)
+- [General_Examples/Printf_UART](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Printf_UART)
 
 
 ## See also

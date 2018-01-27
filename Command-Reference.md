@@ -16,7 +16,13 @@ The _STM8\_Templates_ are written in C and are compatible with [SDCC](http://sdc
   - [Console](Console) Input and Output
   - [I2C](I2C) Communication
   - [Power Saving](Power-Saving) Modes
+  - [Beeper](Beeper) Control
 
+- [Other](Other) Commands
+  - [Misc](Misc) Low-Level Commands
+  - [Beeper](Beeper) Control
+  - [Power Saving](Power-Saving) Modes
+ 
 - [STM8S Discovery](STM8S-Discovery-Reference) Specific Commands
   - (empty)
  

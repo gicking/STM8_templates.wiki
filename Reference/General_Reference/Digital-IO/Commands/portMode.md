@@ -22,13 +22,13 @@ Notes:
 
 ## Syntax
 
-portMode(port,dir,cr1, cr2)
+portMode(pPort,dir,cr1, cr2)
 
 
 ## Parameters
 
 - input: 
-  - port: port you wish to configure, e.g. `PORT_A`
+  - pPort:  address of port to read, e.g. `&PORT_A`
   - dir:  direction bitmask: input(=0) or output(=1)
   - cr1:  control 1 bitmask: input: 0=float, 1=pull-up; output: 0=open-drain, 1=push-pull
   - cr2:  control 2 bitmask: input: 0=no exint, 1=exint; output: 0=slow, 1=fast
@@ -54,14 +54,12 @@ Then toggle all output port pins `HIGH` and `LOW` with 1s delay.
     void setup()
     {
       // set PD0..3 to output/push-pull/fast, and  
-      portMode(PORT_D, 0b00001111, 0b11111111, 0b00001111);
+      portMode(&PORT_D, 0b00001111, 0b11111111, 0b00001111);
     }
 
     void loop()
     {
-      portOutputReg(PORT_D) = 0b11111111;   // set PD0..3 on, others don't care
-      delay(1000);                          // wait 1s
-      portOutputReg(PORT_D) = 0b00000000;   // set PD0..3 off, others don't care
+      portOutputReg(&PORT_D) ^= 0b1111111;  // toggle PD0..3, others are inputs -> don't care
       delay(1000);                          // wait 1s
     }
 

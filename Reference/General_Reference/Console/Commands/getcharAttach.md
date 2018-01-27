@@ -62,7 +62,7 @@ The below code reads user input via UART and `getchar()` / `gets()`.
 
 ## Relevant Tutorial
 
-- [`General_Examples/Gets_Printf_UART`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Gets_Printf_UART)
+- [General_Examples/Gets_Printf_UART](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Gets_Printf_UART)
 
 
 ## See also

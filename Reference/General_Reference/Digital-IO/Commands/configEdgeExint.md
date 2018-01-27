@@ -4,7 +4,8 @@
 
 # Description
 
-Function to set the edge sensitivity for the external port interrupt (EXTI). Note that for port interrupts, all 8 port pins share the same edge sensitivity.
+Function to set the edge sensitivity for the external port interrupt (EXTI). 
+Note that for port interrupts, all 8 port pins share the same edge sensitivity.
 
 Notes:
   - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of a static low pin, change edge sensitivity prior to enabling the external interrupt.
@@ -22,13 +23,13 @@ Notes:
 
 ## Syntax
 
-configExintEdge(port, sensitivity);
+configExintEdge(pPort, sensitivity);
 
 
 ## Parameters
 
 - input: 
-  - port:        port to configure, e.g. `PORT_A`
+  - pPort:       address of port to configure, e.g. `&PORT_A`
   - sensitivity: edge sensitivity to set
     - `LOW`                      : EXTI on low level. Warning: **can stall device on pin static low**
     - `CHANGE`                   : EXTI on both edges
@@ -62,8 +63,8 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
     void setup()
     {
       noInterrupts();
-      configEdgeExint(PORT_E, FALLING);
-      pinMode(PORT_E, 5, INPUT_PULLUP_INTERRUPT);
+      configEdgeExint(&PORT_E, FALLING);
+      pinMode(&PORT_E, 5, INPUT_PULLUP_INTERRUPT);
       interrupts(); 
     }
 
@@ -77,7 +78,7 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 
 ## Relevant Tutorial
 
-- [`General_Examples/Port_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Port_Interrupt)
+- [General_Examples/Port_Interrupt](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Port_Interrupt)
 
 
 ## Notes and Warnings

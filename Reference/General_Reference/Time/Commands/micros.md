@@ -52,9 +52,9 @@ The below code measures the duration of a high pulse on pin PD0 in microseconds.
 
     void loop() {
       uint32_t start, stop;
-      while (!pinInputReg(PORT_D, pin0));
+      while (!pinInputReg(&PORT_D, pin0));
       start = micros();
-      while (pinInputReg(PORT_D, pin0));
+      while (pinInputReg(&PORT_D, pin0));
       stop = micros();
     }
     

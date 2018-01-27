@@ -52,14 +52,14 @@ The below code realizes a (very) simple scheduler using a timout clock.
     #include "timeout.h"
     
     void setup() {
-      pinMode(PORT_D, 0, OUTPUT);
+      pinMode(&PORT_D, 0, OUTPUT);
       setTimeout(0, 123);
     }
 
     void loop() {
       if (checkTimeout(0)) {
         setTimeout(0, 123);
-        pinOutputReg(PORT_D, pin0) ^= 1;
+        pinOutputReg(&PORT_D, pin0) ^= 1;
       }
     }
     
@@ -68,7 +68,7 @@ The below code realizes a (very) simple scheduler using a timout clock.
 
 ## Relevant Tutorial
 
-- [`General_Examples/Attach_1ms_Interrupt`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Attach_1ms_Interrupt)
+- [General_Examples/Attach_1ms_Interrupt](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Attach_1ms_Interrupt)
 
 
 ## See also

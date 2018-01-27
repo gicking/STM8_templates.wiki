@@ -4,10 +4,6 @@ The below commands are not auto-loaded in Arduino-like projects, i.e. which incl
 
 
 ## Commands
-- tone()
-- noTone()
-- pulseIn()
-- pulseInLong()
-- shiftIn()
-- shiftOut()
-
+- [pulseIn()](pulseIn)
+- [shiftIn()](shiftIn)
+- [shiftOut()](shiftOut)

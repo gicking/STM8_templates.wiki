@@ -6,7 +6,7 @@
 
 Set the output state of an I/O pin.
 
-If the pin has been configured as an `OUTPUT` with [`pinMode()`](pinMode), setting a state drives the 
+If the pin has been configured as an `OUTPUT` with [pinMode()](pinMode), setting a state drives the 
 corresponding pin voltage to Vdd for `HIGH` or 0V for `LOW`. 
 
 Notes:
@@ -24,13 +24,13 @@ Notes:
 
 ## Syntax
 
-pinSet(port, pin, state)
+pinSet(pPort, pin, state)
 
 
 ## Parameters
 
 - input: 
-  - port:  port containing the pin you wish to set, e.g. `PORT_A`
+  - pPort:  address of port to set, e.g. `&PORT_A`
   - pin:   pin you wish to set (0...7)
   - state: new pin state (`HIGH` or`LOW`; any non-zero value = `HIGH`)
 
@@ -54,15 +54,15 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
     void setup()
     {
-      pinMode(PORT_D, 0, OUTPUT);  // set PD0 as output
+      pinMode(&PORT_D, 0, OUTPUT);  // set PD0 as output
     }
 
     void loop()
     {
-      pinSet(PORT_D, 0, HIGH);     // set PD0 on
-      delay(1000);                    // wait 1s
-      pinSet(PORT_D, 0, LOW);      // set PD0 off
-      delay(1000);                    // wait 1s
+      pinSet(&PORT_D, 0, HIGH);     // set PD0 on
+      delay(1000);                  // wait 1s
+      pinSet(&PORT_D, 0, LOW);      // set PD0 off
+      delay(1000);                  // wait 1s
     }
 
 <!--- end indent  --->
@@ -70,7 +70,7 @@ The below code makes pin `PD0` (=LED on _STM8S Discovery_) an `OUTPUT` and toggl
 
 ## Relevant Tutorial
 
-- [`General_Examples/Pin_Read_Write`](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Read_Write)
+- [General_Examples/Pin_Read_Write](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/Pin_Read_Write)
 
 
 ## Notes and Warnings
