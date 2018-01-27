@@ -28,6 +28,7 @@
     * [I2C LCD](I2C-LCD)
 * [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md) 
   * [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
+  * [Other](https://github.com/gicking/STM8_templates/blob/master/Projects/Other_Examples/README.md)
   * [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
   * [muBoard](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples)
   * [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
