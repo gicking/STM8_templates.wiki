@@ -6,7 +6,5 @@ Tested with Analog Devices AD5280BRUZ20 (Farnell 1438441).
 
 
 **Commands:**
-- [lcd_init()](lcd_init-I2C)
-- [lcd_clear()](lcd_clear-I2C)
-- [lcd_print()](lcd_print-I2C)
+- [set_dig_poti()](set_dig_poti-I2C)
 
