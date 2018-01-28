@@ -6,5 +6,5 @@ Tested with Analog Devices AD5280BRUZ20 (Farnell 1438441).
 
 
 **Commands:**
-- [set_dig_poti()](set_dig_poti-I2C)
+- [set_dig_poti()](set_dig_poti)
 
