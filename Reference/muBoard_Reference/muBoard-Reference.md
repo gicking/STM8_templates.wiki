@@ -5,5 +5,6 @@ For hardware implementation details please contact the author.
 
 
 ## Library
-  - [I2C LCD](I2C-LCD) Output on a 2x16 Display
+  - [LCD I2C](LCD-I2C) output on a 2x16 display
+  - [Potentiometer I2C](Potentiometer-I2C) digital potentiometer
 

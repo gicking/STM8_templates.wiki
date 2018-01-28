@@ -64,7 +64,7 @@ sets the resistance between terminal A and washer to R=Rmax/255*`res`
 
 ## Relevant Tutorial
 
-- [muBoard_Examples/I2C_potentiometer](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_potentiometer)
+- [General_Examples/I2C_write](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/General_Examples/I2C_write)
 
 
 ## Notes and Warnings
