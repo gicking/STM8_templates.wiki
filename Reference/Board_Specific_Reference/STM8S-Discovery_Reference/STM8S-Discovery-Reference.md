@@ -3,7 +3,9 @@ List of commands specific to the
 which is available e.g. from Farnell (order number: 1775251).
 For hardware implementation details please refer to the board manual. 
 
+- [Alphabetic Command Index](Command-Index-STM8S-Discovery)
 
-## Library
+
+## Specific Commands
   - _empty_
 

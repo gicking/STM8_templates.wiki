@@ -7,8 +7,11 @@
 # required modules
 import sys
 import os
-sys.path.append('../../STM8_templates/Tools')
+sys.path.append('../../../STM8_templates/Tools')
 import misc
+
+# name of command index
+filename = "Command-Index-General.md"
 
 # find all commands below the current folder (='*.md' files starting with lower-case letter) 
 commands = []
@@ -21,7 +24,7 @@ for file in misc.listFiles('.',".md"):
 commands.sort()
 
 # create 
-fp = open("Command-Index.md", "w")
+fp = open(filename, "w")
 fp.write('\n\n')
 for command in commands:
   fp.write('  - ['+command+"()]("+command+")\n")

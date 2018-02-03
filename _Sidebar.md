@@ -1,38 +1,49 @@
 ## Pages
-* [Home](Home)  
-* Getting Started
-  * [Toolchain Installation](Toolchain-Installation)  
-  * [Building Examples](Building-Examples)  
-  * [Compatibility Notes](Compatibility-Notes)  
-* [Command Reference](Command-Reference)
-  * [Command Index](Command-Index)
-  * [General](General-Reference)
-    * [Formats & Constants](Constants)
-    * [Digital I/O](Digital-IO)
-    * [Advanced I/O](Advanced-IO)
-    * [Time](Time)
-    * [Math](Math)
-    * [Characters](Characters)
-    * [Random Numbers](Randon-Numbers)
-    * [Bits and Bytes](Bits-and-Bytes)
-    * [Interrupt](Interrupt)
-    * [Console](Console)
-    * [I2C](I2C)
-  * [Other](Other)
-    * [Misc](Misc)
-    * [Beeper](Beeper)
-    * [Power Saving](Power-Saving)
-  * [STM8S Discovery](STM8S-Discovery-Reference)
-    * (empty)
-  * [muBoard](muBoard-Reference)
-    * [LCD I2C](LCD-I2C)
-    * [Poti I2C](Potentiometer-I2C)
-* [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md) 
-  * [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
-  * [Other](https://github.com/gicking/STM8_templates/blob/master/Projects/Other_Examples/README.md)
-  * [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
-  * [muBoard](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples)
-  * [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
-* [To Do's & Ideas](ToDo-and-Ideas)  
-* [Revision History](Revision-History)  
-* [Legal Stuff](Legal-Stuff)  
+- [Home](Home)  
+
+- Getting Started
+  - [Toolchain Installation](Toolchain-Installation)  
+  - [Building Examples](Building-Examples)  
+  - [Compatibility Notes](Compatibility-Notes)  
+- [Command Reference](Command-Reference)
+  - General Commands
+    - [Command Index](Command-Index-General)
+    - [Literals and Constants](Constants)
+    - [Digital I/O](Digital-IO)
+    - [Advanced I/O](Advanced-IO)
+    - [Time](Time)
+    - [Math](Math)
+    - [Characters](Characters)
+    - [Random Number](Randon-Numbers)
+    - [Bits and Bytes](Bits-and-Bytes)
+    - [Interrupt](Interrupt)
+    - [Console](Console)
+    - [Misc Low-Level](Misc)
+    - [Beeper](Beeper)
+    - [Power Saving](Power-Saving)
+    - UART/Serial
+    - [I2C/Wire](I2C)
+    - SPI
+    - LIN
+    - CAN
+  - Libraries
+    - [LCD BTHQ21605V](LCD-BTHQ21605V-I2C)
+    - [poti AD5280](Dig-Poti-AD5280-I2C)
+    - [poti AD5282](Dig-Poti-AD5282-I2C)
+    - freemodbus 
+    - sdfat
+  - Board Specific
+    - [muBoard](MuBoard-Reference)
+- [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
+  - Universal
+    - [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
+    - Communication
+    - Libraries
+    - [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
+  - Board Specific
+    - [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
+    - [muBoard](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples)
+- [To Do's & Ideas](ToDo-and-Ideas)  
+- [Revision History](Revision-History)  
+- [Legal Stuff](Legal-Stuff)  
+

@@ -1,10 +1,10 @@
 <!--- ---------------------  --->
-<!--- lcd_print() description  --->
+<!--- BTHQ21605V_lcd_print() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Print string to LCD display. 
+Print string to 2x16 LCD display BTHQ21605V. 
 
 Notes:
   - prior to printing, initialize LCD via [lcd_init()](lcd_init) command
@@ -21,7 +21,7 @@ Notes:
 
 ## Syntax
 
-lcd_print(void)
+BTHQ21605V_lcd_print(line,col,str)
 
 
 ## Parameters
@@ -37,35 +37,43 @@ lcd_print(void)
   
 ## Returns
 
-- nothing. For checking if LCD is present, use [lcd_init()](lcd_init-I2C)
+- nothing. For checking if LCD is present, use [BTHQ21605V_lcd_init()](BTHQ21605V_lcd_init-I2C)
 
 
 ## Example Code
 
-The below code prints "hello world" to both LCD lines.
+The below code periodically blinks "hello world" to the LCD.
 
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"   // board-independent main
-    #include "mub_lcd.h"
+    #include "lcd-BTHQ21605V.h"
 
     void setup()
     {
-      // init LCD using address in "mub_lcd.h"
+      // init I2C module 
       i2c_init();
   
       // init and reset LCD display
-      lcd_init();
-
-      // print to LCD
-      lcd_print(1, 1, "hello");
-      lcd_print(2, 1, "world");
+      BTHQ21605V_lcd_init(&PORT_E, 3);
   
     }
 
     void loop()
     {
-      // dummy
+      // print to LCD
+      BTHQ21605V_lcd_print(1, 1, "hello");
+      BTHQ21605V_lcd_print(2, 1, "world");
+      
+      // wait a bit
+      delay(500);
+      
+      // clear LCD display
+      BTHQ21605V_lcd_clear();
+      
+      // wait a bit
+      delay(500);
+
     }
 
 <!--- end indent  --->
@@ -73,12 +81,12 @@ The below code prints "hello world" to both LCD lines.
 
 ## Relevant Tutorial
 
-- [muBoard_Examples/LCD-display_I2C](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/LCD-display_I2C)
+- [Libraries/LCD-BTHQ21605V](https://github.com/gicking/STM8_templates/tree/master/Projects/Libraries/LCD-BTHQ21605V)
 
 
 ## See also
 
-  - [lcd_init()](lcd_init)
-  - [lcd_clear()](lcd_clear)
+  - [BTHQ21605V_lcd_init()](BTHQ21605V_lcd_init)
+  - [BTHQ21605V_lcd_clear()](BTHQ21605V_lcd_clear)
   - [I2C](I2C)
 

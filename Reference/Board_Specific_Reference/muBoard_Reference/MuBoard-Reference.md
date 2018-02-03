@@ -3,8 +3,15 @@ List of commands specific to the  custom
 developed at [Robert Bosch](https://www.bosch.com/) for validation of circuits and ICs.
 For hardware implementation details please contact the author. 
 
+- [Alphabetic Command Index](Command-Index-muBoard)
 
-## Library
-  - [LCD I2C](LCD-I2C) output on a 2x16 display
-  - [Potentiometer I2C](Potentiometer-I2C) digital potentiometer
+
+## Commands
+  - General Commands
+  - IO control
+  - LED control
+  - [LCD](muBoard-LCD) 2x16 display
+  - Low-Side Switch control
+  - HV-Bridge control
+  - [Digital Poti](muBoard-Dig-Poti) control
 

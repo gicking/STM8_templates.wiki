@@ -1,33 +1,33 @@
 <!--- ---------------------  --->
-<!--- set_dig_poti() description  --->
+<!--- AD5280_set_poti() description  --->
 <!--- ---------------------  --->
 
 # Description
 
-Set resistance of digital potentiometer on muBoard via I2C bus.
+Set resistance of 1-channel digital potentiometer AD5280 (20kR Farnell 1438441) via I2C bus.
 
 Notes:
   - initialize I2C bus first using [i2c_init()](i2c_init).
-  - only checked for Analog Devices AD5280BRUZ20 (Farnell 1438441).
-
+    
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `mub_digPoti.h`
+- defined in `digPoti-AD5280.h`
 - **not** loaded by `main_general.h`
-- no `#define` required
+- no `#define` required in config.h
+- custom I2C address can be set via `#define ADDR_I2C_AD5280 _VAL_` in config.h
 
 
 ## Syntax
 
-set_dig_poti(res)
+AD5280_set_poti(res)
 
 
 ## Parameters
 
 - input: 
-  - res:         resistance washer to terminal A in `20kR/255*res` (byte)
+  - res:         resistance washer to terminal A in `Rmax/255*res` (byte)
 
 - output: 
   - none
@@ -44,8 +44,8 @@ The below code ramps the resistance periodically
 
 <!--- start indent with 4 spaces for formating as code  --->
 
-    #include "main_general.h"   // board-independent main
-    #include "mub_digPoti.h"
+    #include "main_general.h"
+    #include "digPoti-AD5280.h"
 
     void setup() {
       i2c_init();
@@ -53,7 +53,7 @@ The below code ramps the resistance periodically
 
     void loop() {
       static uint8_t res = 0;
-      set_dig_poti(res);
+      AD5280_set_poti(res);
       sw_delay(500);
       res += 8;
     }
@@ -63,10 +63,11 @@ The below code ramps the resistance periodically
 
 ## Relevant Tutorial
 
-- [muBoard_Examples/I2C_dig_Poti](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/I2C_dig_Poti)
+- [Libraries/DigPoti-AD5280](https://github.com/gicking/STM8_templates/tree/master/Projects/Libraries/DigPoti-AD5280)
 
 
 ## See also
 
+  - [AD5282_set_poti](AD5282_set_poti)
   - [I2C](I2C)
 
