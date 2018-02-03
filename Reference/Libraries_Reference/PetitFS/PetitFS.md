@@ -26,7 +26,7 @@ If you need higher speed and/or more functionality, use [FatFS](FatFS) instead.
 
 ## Relevant Tutorial
 
-- [Libraries/PetitFS](https://github.com/gicking/STM8_templates/tree/master/Projects/Libraries/PetitFS)
+- [Libraries/PetitFS](https://github.com/gicking/STM8_templates/tree/master/Projects/Libraries/SD-card_petitFS)
 
 
 **Commands:**
