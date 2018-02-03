@@ -30,7 +30,7 @@ If you need higher speed and/or more functionality, use [FatFS](FatFS) instead.
 
 Output:
 <p align="center"> 
-  <img src="../../../Images/PetitFS.png">
+  <img src="Images/PetitFS.png">
 </p>
 
 
