@@ -31,7 +31,7 @@
     - [poti AD5280](Dig-Poti-AD5280-I2C)
     - [poti AD5282](Dig-Poti-AD5282-I2C)
     - freemodbus 
-    - [PetitFS](PetitFS) SD-card (minimal)
+    - [PetitFS](PetitFS) SD-card (min)
     - FatFS: SD card (full)
   - Board Specific
     - [muBoard](MuBoard-Reference)
