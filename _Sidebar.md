@@ -31,7 +31,8 @@
     - [poti AD5280](Dig-Poti-AD5280-I2C)
     - [poti AD5282](Dig-Poti-AD5282-I2C)
     - freemodbus 
-    - sdfat
+    - [PetitFS](PetitFS) SD-card (minimal)
+    - FatFS: SD card (full)
   - Board Specific
     - [muBoard](MuBoard-Reference)
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
