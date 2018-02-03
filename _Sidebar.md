@@ -38,10 +38,10 @@
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
   - Universal
     - [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples)
-    - [Libraries](https://github.com/gicking/STM8_templates/blob/master/Projects/Libraries/README.md)
-    - [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
+    - [Libraries](https://github.com/gicking/STM8_templates/blob/master/Projects/Libraries_Examples)
+    - [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib_Examples)
   - Board Specific
-    - [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
+    - [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples)
     - [muBoard](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples)
 - [To Do's & Ideas](ToDo-and-Ideas)  
 - [Revision History](Revision-History)  
