@@ -28,6 +28,11 @@ If you need higher speed and/or more functionality, use [FatFS](FatFS) instead.
 
 - [Libraries/PetitFS](https://github.com/gicking/STM8_templates/tree/master/Projects/Libraries/SD-card_petitFS)
 
+Output:
+<p align="center"> 
+  <img src="../../../Images/build_process.png">
+</p>
+
 
 **Commands:**
 - [pf_mount()](http://elm-chan.org/fsw/ff/pf/mount.html) - Mount a Volume

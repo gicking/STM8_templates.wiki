@@ -18,19 +18,23 @@ This is an unsorted list of questions, rough ideas and planned features. Impleme
   - [x] LCD support via I2C. See example 'muBoard_Examples/I2C_LCD-Display
   - [x] Halt mode with AWU (power-saving). See example 'General_Examples/Auto-Wakeup'
   - [ ] optional FIFO for all interfaces (UART, SPI,...) 
-  - [ ] modbus RTU / ASCII Protokoll
-  - [ ] SD card write/read via fatFS (put lib into separate folder!)
+  - [x] SD card write/read via [PetitFS](PetitFS)
+  - [ ] SD card write/read via FatFS
   - [ ] play wav from SD card via SPI & TIM1
   - [ ] optional peripheral clock disable (save power)
-  - [ ] flash block operations (require specific code in RAM, how?)
   - [ ] variable CPU clock (currently fix 16MHz)
   - [ ] switching CPU between HSI, HSE and LSI clock
   - [ ] measure LSI accuracy (see AWU module)
   - [ ] clock security features...?
   - [ ] dynamic CPU clock, depending on core load
-  - [ ] LIN master & slave
+  - [ ] UART
+  - [ ] SPI master
+  - [ ] SPI slave
+  - [ ] I2C master
+  - [ ] I2C slave
   - [ ] CAN interface
-  - [ ] I2C master & slave
+  - [ ] LIN master & slave
+  - [ ] modbus RTU / ASCII Protokoll
   - [ ] 1-wire interface
   - [ ] SENT interface
   - [ ] max. complex example with everything...
