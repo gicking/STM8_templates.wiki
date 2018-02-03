@@ -38,8 +38,7 @@
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
   - Universal
     - [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
-    - Communication
-    - Libraries
+    - [Libraries](https://github.com/gicking/STM8_templates/blob/master/Projects/Libraries/README.md)
     - [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
   - Board Specific
     - [STM8S Discovery](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8S_Discovery_Examples/README.md)
