@@ -32,7 +32,7 @@
     - [poti AD5282](Dig-Poti-AD5282-I2C)
     - freemodbus 
     - [PetitFS](PetitFS) SD-card (min)
-    - FatFS: SD card (full)
+    - [FatFS](FatFS): SD card (full)
   - Board Specific
     - [muBoard](MuBoard-Reference)
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)

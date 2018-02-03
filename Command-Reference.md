@@ -33,7 +33,7 @@ reference for details.
 - [Poti AD5282](Dig-Poti-AD5282-I2C): 2-channel digital potentiometer via I2C
 - freemodbus: Modbus slave via Serial
 - [PetitFS](PetitFS): minimal read/write SD-card via bitbang (no file creation)
-- FatFS: read/write SD card via SPI
+- [FatFS](FatFS): read/write SD card via SPI
 
 **Board Specific Commands**
 - [muBoard](MuBoard-Reference) Commands
