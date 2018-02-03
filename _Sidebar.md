@@ -37,7 +37,7 @@
     - [muBoard](MuBoard-Reference)
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
   - Universal
-    - [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples/README.md)
+    - [General](https://github.com/gicking/STM8_templates/blob/master/Projects/General_Examples)
     - [Libraries](https://github.com/gicking/STM8_templates/blob/master/Projects/Libraries/README.md)
     - [Standard Peripheral Lib](https://github.com/gicking/STM8_templates/blob/master/Projects/STM8_StdPeriphLib/README.md)
   - Board Specific
