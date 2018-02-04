@@ -6,7 +6,7 @@
 
 Calculates the sine of an angle (in radians). The result will be between -1 and 1.
 
-Note: for conversion degrees to radians, use rad2deg()
+Note: for conversion degrees to radians, use [rad2deg()](rad2deg)
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
@@ -79,7 +79,12 @@ The below code prints a table for y=sin(x) between 0..360 degrees. Note that the
 
 ## See also
 
-  - [cos()](cos)
-  - [tan()](tan)
-  - [rad2deg()](rad2deg)
-  - [deg2rad()](deg2rad)
+- [deg2rad()](deg2rad)
+- [rad2deg()](rad2deg)
+- [cos()](cos)
+- [tan()](tan)
+- [asin()](asin)
+- [acos()](acos)
+- [atan()](atan)
+- [atan2()](atan2)
+

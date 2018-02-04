@@ -85,12 +85,7 @@ The below code prints the values from -10..10, clipped to [-5;5].
 
 ## See also
 
-  - [abs()](abs)
-  - [map()](map)
-  - [scale()](scale)
-  - [max()](max)
-  - [min()](min)
-  - [pow()](pow)
-  - [sq()](sq)
-  - [sqrt()](sqrt)
+- [inRange()](inRange)
+- [map()](map)
+- [scale()](scale)
 

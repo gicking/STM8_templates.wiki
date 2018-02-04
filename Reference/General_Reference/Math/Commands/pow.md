@@ -81,12 +81,9 @@ The below code prints a table for y=x^2.5. Note that the example requires option
 
 ## See also
 
-  - [abs()](abs)
-  - [constrain()](constrain)
-  - [map()](map)
-  - [scale()](scale)
-  - [max()](max)
-  - [min()](min)
-  - [sq()](sq)
-  - [sqrt()](sqrt)
+- [sq()](sq)
+- [sqrt()](sqrt)
+- [exp()](exp)
+- [log()](log)
+- [log10()](log10)
 

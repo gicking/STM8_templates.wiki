@@ -1,12 +1,12 @@
 <!--- ---------------------  --->
-<!--- sin() description  --->
+<!--- tan() description  --->
 <!--- ---------------------  --->
 
 # Description
 
 Calculates the tangent of an angle (in radians). The result will be between negative infinity and infinity.
 
-Note: for conversion degrees to radians, use rad2deg()
+Note: for conversion degrees to radians, use [rad2deg()](rad2deg)
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
@@ -79,7 +79,12 @@ The below code prints a table for y=tan(x) between 0..180 degrees. Note that the
 
 ## See also
 
-  - [cos()](cos)
-  - [sin()](sin)
-  - [rad2deg()](rad2deg)
-  - [deg2rad()](deg2rad)
+- [deg2rad()](deg2rad)
+- [rad2deg()](rad2deg)
+- [sin()](sin)
+- [cos()](cos)
+- [asin()](asin)
+- [acos()](acos)
+- [atan()](atan)
+- [atan2()](atan2)
+

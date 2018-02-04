@@ -78,5 +78,12 @@ The below code prints a table of angles in radians and degrees. Note that the ex
 
 ## See also
 
-  - [deg2rad()](deg2rad)
-  - [PI](PI)
+- [deg2rad()](deg2rad)
+- [sin()](sin)
+- [cos()](cos)
+- [tan()](tan)
+- [asin()](asin)
+- [acos()](acos)
+- [atan()](atan)
+- [atan2()](atan2)
+

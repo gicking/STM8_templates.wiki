@@ -4,18 +4,29 @@ All below commands are auto-loaded in Arduino-like projects, i.e. which include 
 
 
 ## Commands
-- [abs()](abs)
 - [constrain()](constrain)
+- [inRange()](inRange)
 - [map()](map)
 - [scale()](scale)
+----------
+- [abs()](abs)
 - [max()](max)
 - [min()](min)
+----------
 - [pow()](pow)
 - [sq()](sq)
 - [sqrt()](sqrt)
-- [cos()](cos())
-- [sin()](sin())
-- [tan()](tan())
-- [rad2deg()](rad2deg)
+- [exp()](exp)
+- [log()](log)
+- [log10()](log10)
+----------
 - [deg2rad()](deg2rad)
+- [rad2deg()](rad2deg)
+- [sin()](sin)
+- [cos()](cos)
+- [tan()](tan)
+- [asin()](asin)
+- [acos()](acos)
+- [atan()](atan)
+- [atan2()](atan2)
 

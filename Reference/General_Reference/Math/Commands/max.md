@@ -82,11 +82,5 @@ The below code finds the maximum and minimum random number and prints it.
 ## See also
 
   - [abs()](abs)
-  - [constrain()](constrain)
-  - [map()](map)
-  - [scale()](scale)
   - [min()](min)
-  - [pow()](pow)
-  - [sq()](sq)
-  - [sqrt()](sqrt)
 

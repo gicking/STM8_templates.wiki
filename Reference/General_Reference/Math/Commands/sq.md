@@ -83,12 +83,9 @@ The below code prints a table for y=x*x. Note that the example requires option `
 
 ## See also
 
-  - [abs()](abs)
-  - [constrain()](constrain)
-  - [map()](map)
-  - [scale()](scale)
-  - [max()](max)
-  - [min()](min)
-  - [pow()](pow)
-  - [sqrt()](sqrt)
+- [pow()](pow)
+- [sqrt()](sqrt)
+- [exp()](exp)
+- [log()](log)
+- [log10()](log10)
 

@@ -82,12 +82,6 @@ The below code prints the absolute value of numbers from -5..5.
 
 ## See also
 
-  - [constrain()](constrain)
-  - [map()](map)
-  - [scale()](scale)
   - [max()](max)
   - [min()](min)
-  - [pow()](pow)
-  - [sq()](sq)
-  - [sqrt()](sqrt)
 

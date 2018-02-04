@@ -78,12 +78,9 @@ The below code prints a table for y=sqrt(x). Note that the example requires opti
 
 ## See also
 
-  - [abs()](abs)
-  - [constrain()](constrain)
-  - [map()](map)
-  - [scale()](scale)
-  - [max()](max)
-  - [min()](min)
-  - [pow()](pow)
-  - [sq()](sq)
+- [pow()](pow)
+- [sq()](sq)
+- [exp()](exp)
+- [log()](log)
+- [log10()](log10)
 

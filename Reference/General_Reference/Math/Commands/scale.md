@@ -92,12 +92,7 @@ The below prints scales the raw 10-bit ADC values to 0..5000mV range.
 
 ## See also
 
-  - [abs()](abs)
-  - [constrain()](constrain)
-  - [map()](map)
-  - [max()](max)
-  - [min()](min)
-  - [pow()](pow)
-  - [sq()](sq)
-  - [sqrt()](sqrt)
+- [constrain()](constrain)
+- [inRange()](inRange)
+- [map()](map)
 
