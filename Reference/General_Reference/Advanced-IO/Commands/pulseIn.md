@@ -2,6 +2,8 @@
 <!--- pulseIn() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Advanced-IO](Advanced-IO)
+
 # Description
 
 Measures the duration of a pulse (either `HIGH` or `LOW`) on a pin. For example, if `state` is `HIGH`, 

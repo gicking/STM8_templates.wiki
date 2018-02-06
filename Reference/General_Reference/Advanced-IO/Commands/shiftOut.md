@@ -2,6 +2,8 @@
 <!--- shiftOut() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Advanced-IO](Advanced-IO)
+
 # Description
 
 Shifts out a byte of data one bit at a time. Starts from either the most (i.e. the leftmost) or least (rightmost) significant bit. Each bit is written in turn to a data pin, after which a clock pin is pulsed (taken high, then low) to indicate that the bit is available.

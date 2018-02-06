@@ -2,6 +2,8 @@
 <!--- shiftIn() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Advanced-IO](Advanced-IO)
+
 # Description
 
 Shifts in a byte of data one bit at a time. Starts from either the most (i.e. the leftmost) or least (rightmost) significant bit. For each bit, the clock pin is pulled high, the next bit is read from the data line, and then the clock pin is taken low.
