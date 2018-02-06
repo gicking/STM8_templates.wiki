@@ -10,7 +10,7 @@ reference for details.
 - [Command Index](Command-Index-General)
 - [Number Formats and Constants](Constants)
 - [Digital I/O](Digital-IO) Control
-- [Analog I/O](Anaolg-IO) Control
+- [Analog I/O](Analog-IO) Control
 - [Advanced I/O](Advanced-IO) Control
 - [Time](Time) Keeping Functions
 - [Math](Math) Functions

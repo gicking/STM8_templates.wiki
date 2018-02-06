@@ -10,7 +10,7 @@
     - [Command Index](Command-Index-General)
     - [Literals and Constants](Constants)
     - [Digital I/O](Digital-IO)
-    - [Analog I/O](Anaolg-IO)
+    - [Analog I/O](Analog-IO)
     - [Advanced I/O](Advanced-IO)
     - [Time](Time)
     - [Math](Math)
