@@ -1,3 +1,5 @@
+back to [Command Reference](Command-Reference)
+
 List of commands for controlling the STM8 `BEEP` module e.g. to generate an acoustic warning
 via a buzzer. 
 

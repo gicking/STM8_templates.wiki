@@ -1,3 +1,5 @@
+back to [Command Reference](Command-Reference)
+
 Library of functions for [Inter-Integrated-Circuit](https://en.wikipedia.org/wiki/I%C2%B2C) 
 (I2C, IIC or Wire) communication (currently only master mode). 
 

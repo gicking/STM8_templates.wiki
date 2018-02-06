@@ -1,3 +1,5 @@
+back to [Command Reference](Command-Reference)
+
 List of commands for pseudo-random number gerenation. Due to lack of function overloading the naming is partly 
 different from [Arduino](https://www.arduino.cc/) platform, however functionality is the same.
 

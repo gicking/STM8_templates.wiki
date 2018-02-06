@@ -1,3 +1,5 @@
+back to [Command Reference](Command-Reference)
+
 List of commands for activating the different STM8 low-power modes. These allow battery powered operation
 with minimal power consumption. 
 

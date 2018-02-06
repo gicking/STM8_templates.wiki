@@ -1,3 +1,5 @@
+back to [Command Reference](Command-Reference)
+
 List of commands for user input and output via serial interface and `stdio.h` functions. Specifically use
   - [putcharAttach()](putcharAttach) for formatted printing via `printf()` e.g. via UART interface. 
     This corresponds to `Serial.print()` on [Arduino](https://www.arduino.cc/) platform.
