@@ -2,6 +2,8 @@
 <!--- configEdgeExint() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Function to set the edge sensitivity for the external port interrupt (EXTI). 

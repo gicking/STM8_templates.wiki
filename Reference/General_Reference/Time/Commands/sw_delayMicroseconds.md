@@ -2,6 +2,8 @@
 <!--- sw_delayMicroseconds() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Pauses the program for the amount of time (in microseconds) specified as parameter. There are a thousand microseconds 

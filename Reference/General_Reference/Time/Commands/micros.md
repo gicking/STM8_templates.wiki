@@ -2,6 +2,8 @@
 <!--- micros() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Returns the number of microseconds since the controller began running the current program. This number will overflow 

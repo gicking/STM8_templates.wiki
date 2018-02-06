@@ -2,6 +2,8 @@
 <!--- i2c_init() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [I2C](I2C)
+
 # Description
 
 Initialize the I2C module of the controller. Currently, only a fixed setting is used, namely:

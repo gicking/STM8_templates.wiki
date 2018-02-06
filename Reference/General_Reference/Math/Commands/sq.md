@@ -2,6 +2,8 @@
 <!--- sq() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the square of a number: the number multiplied by itself.

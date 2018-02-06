@@ -2,6 +2,8 @@
 <!--- i2c_start() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [I2C](I2C)
+
 # Description
 
 Generate a "start condition" on the I2C bus to initiate a transmission. In case no slave

@@ -2,6 +2,8 @@
 <!--- atan2() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the arctangent (in radians) of two arguments. The result will be between `-PI` and `PI`

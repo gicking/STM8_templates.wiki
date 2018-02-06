@@ -2,6 +2,8 @@
 <!--- getStopwatch() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Returns the milliseconds since one of several stopwatches was started. Stopwatches are started via [startStopwatch()](startStopwatch).

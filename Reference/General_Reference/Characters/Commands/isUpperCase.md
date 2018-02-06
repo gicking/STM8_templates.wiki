@@ -2,6 +2,8 @@
 <!--- isUpperCase() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is upper case (that is a letter in upper case). Returns true if thisChar is upper case.

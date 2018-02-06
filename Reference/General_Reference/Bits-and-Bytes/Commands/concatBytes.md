@@ -2,6 +2,8 @@
 <!--- concatBytes() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Concat two byte variables to a 16bit word variable. 

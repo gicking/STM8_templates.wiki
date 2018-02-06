@@ -2,6 +2,8 @@
 <!--- getcharDetach() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Console](Console)
+
 # Description
 
 Reset input function for `getchar()` to dummy. Is e.g. used by `gets()` for reading strings via UART.

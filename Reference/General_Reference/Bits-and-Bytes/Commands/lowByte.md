@@ -2,6 +2,8 @@
 <!--- lowByte() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Extracts the low-order (rightmost) byte of a variable (e.g. a word).

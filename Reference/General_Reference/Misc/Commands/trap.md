@@ -2,6 +2,8 @@
 <!--- trap() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Misc](Misc)
+
 # Description
 
 Trigger the software trap interrupt. While I don't really see the use case for calling the `TRAP_ISR` 

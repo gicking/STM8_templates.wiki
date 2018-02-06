@@ -2,6 +2,8 @@
 <!--- ADC_init() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Analog-IO](Analog-IO)
+
 # Description
 
 Initializes the ADC for single-shot or continous conversion mode. Conversion is not 

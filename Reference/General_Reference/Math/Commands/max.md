@@ -2,6 +2,8 @@
 <!--- max() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the maximum of two numbers.

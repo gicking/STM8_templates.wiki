@@ -2,6 +2,8 @@
 <!--- lowPower_Halt() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
+
 # Description
 
 Enter the STM8 `HALT` low-power mode. In this mode all clocks and peripherals are stopped, main regulator is disabled and flash is put to sleep mode. As a consequence:

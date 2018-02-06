@@ -2,6 +2,8 @@
 <!--- lowPower_Wait() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
+
 # Description
 
 Enter the STM8 `WAIT` low-power mode. In this mode only the CPU is stopped, while all clocks and peripherals remain active. As a consequence:

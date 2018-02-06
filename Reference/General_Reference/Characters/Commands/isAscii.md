@@ -2,6 +2,8 @@
 <!--- isAscii() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is Ascii. Returns true if thisChar contains an Ascii character.

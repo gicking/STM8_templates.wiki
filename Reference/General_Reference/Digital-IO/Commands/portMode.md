@@ -2,6 +2,8 @@
 <!--- portMode() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Individually configure each of the specified 8 port pins of the specified I/O port as input or output. Inputs can optionally be configured with pull-up and/or external (port) interrupt. Outputs can optionally be configured as open-drain and/or slow mode e.g. for better EMC behavior.

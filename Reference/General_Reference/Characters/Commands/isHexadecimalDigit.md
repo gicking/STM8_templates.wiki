@@ -2,6 +2,8 @@
 <!--- isHexadecimalDigit() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is an hexadecimal digit (A-F, 0-9). Returns true if thisChar contains an hexadecimal digit.

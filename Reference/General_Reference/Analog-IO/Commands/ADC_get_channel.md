@@ -2,6 +2,8 @@
 <!--- ADC_get_channel() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Analog-IO](Analog-IO)
+
 # Description
 
 Read the currently set ADC channel previously set by [ADC_set_channel()](ADC_set_channel). 

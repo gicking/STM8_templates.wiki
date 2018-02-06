@@ -2,6 +2,8 @@
 <!--- beep() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Beeper](Beeper)
+
 # Description
 
 Activate the buzzer output of the STM8 `BEEP` module e.g. to generate an acoustic notification. 

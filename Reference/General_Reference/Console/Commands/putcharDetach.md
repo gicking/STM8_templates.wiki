@@ -2,6 +2,8 @@
 <!--- putcharDetach() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Console](Console)
+
 # Description
 
 Reset output function for `putchar()` to dummy. Is e.g. used by `printf()` for writing output via UART.

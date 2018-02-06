@@ -2,6 +2,8 @@
 <!--- isControl() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is a control character. Returns true if thisChar is a control character.

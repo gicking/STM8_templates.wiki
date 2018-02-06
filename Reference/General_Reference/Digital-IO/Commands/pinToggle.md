@@ -2,6 +2,8 @@
 <!--- pinToggle() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Toggle the output state of an I/O pin from low (= 0V) to high (= 3.3V or 5V, depending on supply).

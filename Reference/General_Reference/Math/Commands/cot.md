@@ -2,6 +2,8 @@
 <!--- sin() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the tangent of an angle (in radians). The result will be between negative infinity and infinity.

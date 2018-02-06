@@ -2,6 +2,8 @@
 <!--- log() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculate the natural logarithm of the argument for base `e` (`EUL`, see [constants](predefined-constants)).

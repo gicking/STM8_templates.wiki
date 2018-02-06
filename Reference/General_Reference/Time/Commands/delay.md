@@ -2,6 +2,8 @@
 <!--- delay() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Pauses the program for the amount of time (in milliseconds) specified as parameter. There are 1000 milliseconds in a second.

@@ -4,6 +4,8 @@
 
 # Description
 
+back to [Command Reference](Command-Reference) / [Analog-IO](Analog-IO)
+
 Set ADC measurement channel for continuous conversion (see [ADC_init()](ADC_init)). 
  
 Notes:

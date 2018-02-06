@@ -2,6 +2,8 @@
 <!--- noBeep() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Beeper](Beeper)
+
 # Description
 
 Deactivates the buzzer output, started via [beep()](beep) and duration 0ms (-> non-blocking). 

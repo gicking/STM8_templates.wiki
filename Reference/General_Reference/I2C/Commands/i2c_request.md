@@ -2,6 +2,8 @@
 <!--- i2c_request() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [I2C](I2C)
+
 # Description
 
 Request data from an I2C slave via pins `SCL`and `SDA`. Before the request, a start condition must

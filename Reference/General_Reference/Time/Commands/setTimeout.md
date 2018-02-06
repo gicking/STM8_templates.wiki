@@ -2,6 +2,8 @@
 <!--- setTimeout() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Start one of multiple timeout clocks. Expiry of the timeouts can be checked via [checkTimeout()](checkTimeout).

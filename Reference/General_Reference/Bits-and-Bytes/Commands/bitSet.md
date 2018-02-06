@@ -2,6 +2,8 @@
 <!--- bitSet() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Sets (writes a 1 to) a bit of a numeric variable.

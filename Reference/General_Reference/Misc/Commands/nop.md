@@ -2,6 +2,8 @@
 <!--- nop() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Misc](Misc)
+
 # Description
 
 Performs a `NOP` (=no-operation). This is the easiest and fastest way to delay the code execution

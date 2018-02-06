@@ -2,6 +2,8 @@
 <!--- acos() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the arccosine (in radians) of an argument. The result will be between `0` and `PI`

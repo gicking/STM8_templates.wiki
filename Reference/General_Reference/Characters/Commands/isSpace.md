@@ -2,6 +2,8 @@
 <!--- isSpace() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is the space character. Returns true if thisChar contains the space character.

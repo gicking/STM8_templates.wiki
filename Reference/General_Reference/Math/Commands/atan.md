@@ -2,6 +2,8 @@
 <!--- atan() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the arctangent (in radians) of an argument. The result will be between `-HALF_PI` and `HALF_PI`

@@ -2,6 +2,8 @@
 <!--- bitRead() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Reads a bit of a number.

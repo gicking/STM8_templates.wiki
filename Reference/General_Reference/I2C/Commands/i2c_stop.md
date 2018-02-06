@@ -2,6 +2,8 @@
 <!--- i2c_stop() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [I2C](I2C)
+
 # Description
 
 Terminate an I2C transmission by generating a "stop condition" on the bus. In case no slave

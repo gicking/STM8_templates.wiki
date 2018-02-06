@@ -2,6 +2,8 @@
 <!--- isAlpha() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is alpha (that is a letter). Returns true if thisChar contains a letter.

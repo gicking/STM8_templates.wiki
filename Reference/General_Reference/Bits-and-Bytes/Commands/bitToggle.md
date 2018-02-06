@@ -2,6 +2,8 @@
 <!--- bitToggle() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Toggle bit state of a numeric variable.

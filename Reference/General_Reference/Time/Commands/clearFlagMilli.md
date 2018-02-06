@@ -2,6 +2,8 @@
 <!--- clearFlagMilli() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Resets the 1ms flag for checking via [flagMilli()](flagMilli). The flag is set in the TIM4 update ISR, 

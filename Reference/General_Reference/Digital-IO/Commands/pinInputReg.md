@@ -2,6 +2,8 @@
 <!--- pinInputReg() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Direct read access to the pin input state register.

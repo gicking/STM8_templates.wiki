@@ -2,6 +2,8 @@
 <!--- lowPower_HaltAWU() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
+
 # Description
 
 Enter the STM8 `HALT` low-power mode with auto-wake (AWU) enabled. In this mode the CPU clock and all peripherals (except AWU) are stopped, main regulator is disabled and flash is put to sleep mode. In contrast to [lowPower_Halt()](lowPower_Halt) the AWU is active and configured as wake source. Consequence:

@@ -2,6 +2,8 @@
 <!--- randomSeed() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Random-Numbers](Random-Numbers)
+
 # Description
 
 Initialize the pseudo-random number generator, causing it to start at an arbitrary point in its random sequence. 

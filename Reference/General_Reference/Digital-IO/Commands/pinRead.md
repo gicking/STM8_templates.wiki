@@ -2,6 +2,8 @@
 <!--- pinRead() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Read the input state of an I/O pin.

@@ -2,6 +2,8 @@
 <!--- isLowerCase() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is lower case (that is a letter in lower case). Returns true if thisChar contains a letter in lower case.

@@ -2,6 +2,8 @@
 <!--- detachInterruptMillis() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Dynamically detach a user function from the 1ms interrupt (TIM4 update ISR), which was previously attached via [attachInterruptMillis()](attachInterruptMillis). 

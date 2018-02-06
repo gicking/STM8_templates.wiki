@@ -2,6 +2,8 @@
 <!--- noInterrupts() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
+
 # Description
 
 Disables interrupts (you can re-enable them with [interrupts()](interrupts). Interrupts allow certain important 

@@ -2,6 +2,8 @@
 <!--- cos() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the cosine of an angle (in radians). The result will be between -1 and 1.

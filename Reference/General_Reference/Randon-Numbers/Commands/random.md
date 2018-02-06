@@ -2,6 +2,8 @@
 <!--- random() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Random-Numbers](Random-Numbers)
+
 # Description
 
 Generate a pseudo-random number within [0;32767]

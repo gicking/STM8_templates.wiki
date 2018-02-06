@@ -2,6 +2,8 @@
 <!--- min() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the minimum of two numbers.

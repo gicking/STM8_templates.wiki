@@ -2,6 +2,8 @@
 <!--- exp() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculate the `e` (`EUL`, see [constants](predefined-constants)) raised to the given power arg.

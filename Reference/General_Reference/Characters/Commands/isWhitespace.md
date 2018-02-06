@@ -2,6 +2,8 @@
 <!--- isWhitespace() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is a white space, that is space, formfeed ('\f'), newline ('\n'), carriage return ('\r'), 

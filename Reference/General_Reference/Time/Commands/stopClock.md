@@ -2,6 +2,8 @@
 <!--- stopClock() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Selectively disables the interrupt used for time-keeping (1ms timer4 update). Can be re-enabled using [startClock()](startClock).

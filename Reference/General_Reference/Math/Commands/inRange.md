@@ -2,6 +2,8 @@
 <!--- inRange() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Checks whther a value `x` is within a given number range `[low;high]`.

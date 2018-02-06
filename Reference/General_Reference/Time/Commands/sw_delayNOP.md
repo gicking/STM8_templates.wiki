@@ -2,6 +2,8 @@
 <!--- sw_delayNOP() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Time](Time)
+
 # Description
 
 Pauses the program for very short times up to approximately 100 microseconds using `NOP`s. 

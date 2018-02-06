@@ -2,6 +2,8 @@
 <!--- bitClear() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Bits-and-Bytes](Bits-and-Bytes)
+
 # Description
 
 Clears (writes a 0 to) a bit of a numeric variable.

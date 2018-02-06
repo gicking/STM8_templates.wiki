@@ -2,6 +2,8 @@
 <!--- getcharAttach() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Console](Console)
+
 # Description
 
 Set input function used by `getchar()`from `stdio.h`. Is e.g. used by `gets()` for reading strings via UART.

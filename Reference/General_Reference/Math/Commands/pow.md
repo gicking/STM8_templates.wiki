@@ -2,6 +2,8 @@
 <!--- pow() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Math](Math)
+
 # Description
 
 Calculates the value of a number raised to a power. `pow()` can be used to raise a number to a fractional power. 

@@ -2,6 +2,8 @@
 <!--- isGraph() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Characters](Characters)
+
 # Description
 
 Analyse if a char is printable with some content (space is printable but has no content). Returns true if thisChar is printable.

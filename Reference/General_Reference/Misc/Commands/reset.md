@@ -2,6 +2,8 @@
 <!--- reset() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Misc](Misc)
+
 # Description
 
 Reset the STM8 using the watchdog module `WWDG`. See reference manual for details. May be useful to

@@ -2,6 +2,8 @@
 <!--- AWU_resetFlag() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
+
 # Description
 
 Reset auto-wakeup (AWU) flag after wake from STM8 "Active Halt" mode. Note that resetting this flag is mandatory (see example)! 

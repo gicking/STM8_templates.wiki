@@ -2,6 +2,8 @@
 <!--- portInputReg() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Direct read access to the port input state register. This allows fast read access e.g. for parallel interfaces. 

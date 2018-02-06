@@ -2,6 +2,8 @@
 <!--- portOutputReg() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
+
 # Description
 
 Direct write access to the port output state register. This allows fast write access e.g. for parallel interfaces. 
