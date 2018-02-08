@@ -57,10 +57,13 @@ The below code performs alternating measurenets on `AIN5` and `AIN6` pins.
     void loop()
     {
       uint16_t result;
-      if (ADC_get_channel() == 5)
-        result = ADC_measure(6);
-      else
-        result = ADC_measure(5);      
+      if (ADC_check_conversion_flag()) {
+        if (ADC_get_channel() == 5)
+          result = ADC_measure(6);
+        else
+          result = ADC_measure(5);      
+        ADC_reset_conversion_flag();
+      }
       // ...do something with it
       delay(100);
     }
@@ -85,6 +88,7 @@ To **avoid damage**
   - [ADC_measure()](ADC_measure)
   - [ADC_set_channel()](ADC_set_channel)
   - [ADC_start_conversion()](ADC_start_conversion)
+  - [ADC_stop_conversion()](ADC_stop_conversion)
   - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
   - [ADC_get_result()](ADC_get_result)
   - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)

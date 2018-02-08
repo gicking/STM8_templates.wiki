@@ -12,6 +12,7 @@ Notes:
   - Only pins marked as `AINx` in respective device datasheet have ADC capability.
   - For accurate ADC results configure the respective pin as `INPUT` via [pinMode()](pinMode)
   - `ADC_set_channel()` has no effect in single shot mode
+  - continuous ADC conversion consumes comparatively high power --> use single-shot mode in energy sensitive applications
 
 
 ## Inclusion
@@ -61,7 +62,10 @@ The below code initializes the ADC for continuous measurements of pin `AIN5`.
     void loop()
     {
       uint16_t result;
-      result = ADC_get_result(5);
+      if (ADC_check_conversion_flag()) {
+        result = ADC_get_result(5);
+        ADC_reset_conversion_flag();
+      }
       // ...do something with it
       delay(100);
     }
@@ -86,6 +90,7 @@ To **avoid damage**
   - [ADC_measure()](ADC_measure)
   - [ADC_get_channel()](ADC_get_channel)
   - [ADC_start_conversion()](ADC_start_conversion)
+  - [ADC_stop_conversion()](ADC_stop_conversion)
   - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
   - [ADC_get_result()](ADC_get_result)
   - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)

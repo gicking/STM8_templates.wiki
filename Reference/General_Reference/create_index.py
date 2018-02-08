@@ -13,11 +13,12 @@ import misc
 # name of command index
 filename = "Command-Index-General.md"
 
-# find all commands below the current folder (='*.md' files starting with lower-case letter) 
+# find all commands below the current folder (='*.md' files starting inside a folder 'Commands') 
 commands = []
 for file in misc.listFiles('.',".md"):
   name = os.path.splitext(os.path.basename(file))[0]
-  if name[0]>='a' and name[0]<='z':
+  folder = os.path.split(os.path.dirname(file))[1]
+  if folder == 'Commands':
     commands.append(os.path.splitext(os.path.basename(file))[0])
 
 # sort alphabetically

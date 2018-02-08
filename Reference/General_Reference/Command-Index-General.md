@@ -1,5 +1,18 @@
 
 
+  - [ADC_ISR()](ADC_ISR)
+  - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
+  - [ADC_disable_interrupt()](ADC_disable_interrupt)
+  - [ADC_enable_interrupt()](ADC_enable_interrupt)
+  - [ADC_get_channel()](ADC_get_channel)
+  - [ADC_get_result()](ADC_get_result)
+  - [ADC_init()](ADC_init)
+  - [ADC_measure()](ADC_measure)
+  - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)
+  - [ADC_set_channel()](ADC_set_channel)
+  - [ADC_start_conversion()](ADC_start_conversion)
+  - [ADC_stop_conversion()](ADC_stop_conversion)
+  - [AWU_resetFlag()](AWU_resetFlag)
   - [abs()](abs)
   - [acos()](acos)
   - [asin()](asin)

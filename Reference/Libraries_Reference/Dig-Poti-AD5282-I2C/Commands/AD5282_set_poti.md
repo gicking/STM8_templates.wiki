@@ -2,6 +2,8 @@
 <!--- AD5282_set_poti() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Dig-Poti-AD5282-I2C](Dig-Poti-AD5282-I2C)
+
 # Description
 
 Set resistance of 2-channel digital potentiometer AD5282 (200kR Farnell 1438442) via I2C bus.

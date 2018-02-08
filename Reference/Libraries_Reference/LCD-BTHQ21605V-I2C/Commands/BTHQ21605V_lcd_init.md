@@ -2,6 +2,8 @@
 <!--- BTHQ21605V_lcd_init() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [LCD-BTHQ21605V-I2C](LCD-BTHQ21605V-I2C)
+
 # Description
 
 Resets the I2C LCD display via (high active) reset pin and clears it for output. 

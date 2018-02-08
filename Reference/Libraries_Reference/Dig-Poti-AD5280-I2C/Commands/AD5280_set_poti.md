@@ -2,6 +2,8 @@
 <!--- AD5280_set_poti() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [Dig-Poti-AD5280-I2C](Dig-Poti-AD5280-I2C)
+
 # Description
 
 Set resistance of 1-channel digital potentiometer AD5280 (20kR Farnell 1438441) via I2C bus.

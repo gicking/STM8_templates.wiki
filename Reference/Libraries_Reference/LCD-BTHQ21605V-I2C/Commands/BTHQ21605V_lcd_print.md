@@ -2,6 +2,8 @@
 <!--- BTHQ21605V_lcd_print() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [LCD-BTHQ21605V-I2C](LCD-BTHQ21605V-I2C)
+
 # Description
 
 Print string to 2x16 LCD display BTHQ21605V. 

@@ -37,5 +37,6 @@ reference for details.
 - [FatFS](FatFS): read/write SD card via SPI
 
 **Board Specific Commands**
+- [STM8S Discovery](STM8S-Discovery-Reference)
 - [muBoard](MuBoard-Reference) Commands
 

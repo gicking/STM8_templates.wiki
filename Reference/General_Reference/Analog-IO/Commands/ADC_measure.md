@@ -17,7 +17,7 @@ Notes:
   - Only pins marked as `AINx` in respective device datasheet have ADC capability.
   - For accurate ADC results configure the respective pin as `INPUT` via [pinMode()](pinMode)
   - ADC measurements are not ideal for various reasons. Consider this in your projects
-  - `ADC_measure()` should not be combined with ADC interrupts (see [ADC_ISR()](ADC_ISR))
+  - `ADC_measure()` should not be used in continuous mode (see [ADC_init()](ADC_init)), or with ADC interrupts (see [ADC_ISR()](ADC_ISR))
 
 
 ## Inclusion
@@ -91,6 +91,7 @@ To **avoid damage**
   - [ADC_set_channel()](ADC_set_channel)
   - [ADC_get_channel()](ADC_get_channel)
   - [ADC_start_conversion()](ADC_start_conversion)
+  - [ADC_stop_conversion()](ADC_stop_conversion)
   - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
   - [ADC_get_result()](ADC_get_result)
   - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)

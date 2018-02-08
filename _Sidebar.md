@@ -35,6 +35,7 @@
     - [PetitFS](PetitFS) SD-card (min)
     - [FatFS](FatFS): SD card (full)
   - Board Specific
+    - [STM8S Discovery](STM8S-Discovery-Reference)
     - [muBoard](MuBoard-Reference)
 - [Tutorials](https://github.com/gicking/STM8_templates/blob/master/Projects/README.md)
   - Universal

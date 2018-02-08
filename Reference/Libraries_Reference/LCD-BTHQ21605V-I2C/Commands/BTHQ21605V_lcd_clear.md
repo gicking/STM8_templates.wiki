@@ -2,6 +2,8 @@
 <!--- lcd_clear() description  --->
 <!--- ---------------------  --->
 
+back to [Command Reference](Command-Reference) / [LCD-BTHQ21605V-I2C](LCD-BTHQ21605V-I2C)
+
 # Description
 
 Clear the BTHQ21605V I2C LCD display content. 
