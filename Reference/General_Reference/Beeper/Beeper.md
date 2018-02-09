@@ -8,6 +8,8 @@ Notes:
     flexibility, e.g. for playing music, use a dedicated timer instead. 
   - beep output may be an alternate I/O function, which needs to be enabled first (see examples)
 
+
 ## Commands
+
 - [beep()](beep)
 - [noBeep()](noBeep)

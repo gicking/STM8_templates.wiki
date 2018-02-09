@@ -27,6 +27,7 @@ The below commands are not auto-loaded in Arduino-like projects, i.e. which incl
 
 
 **Commands:**
+
 - [i2c_init()](i2c_init)
 - [i2c_start()](i2c_start)
 - [i2c_stop()](i2c_stop)

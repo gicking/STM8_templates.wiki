@@ -38,7 +38,11 @@ The actual current consumption depends on many details, like specific device, cl
 
 
 **Commands:**
+
 - [lowPower_Wait()](lowPower_Wait)
-- [lowPower_HaltAWU()](lowPower_HaltAWU)
 - [lowPower_Halt()](lowPower_Halt)
+- [lowPower_HaltAWU()](lowPower_HaltAWU)
 - [AWU_resetFlag()](AWU_resetFlag)
+----------
+- [AWU_ISR()](AWU_ISR)
+

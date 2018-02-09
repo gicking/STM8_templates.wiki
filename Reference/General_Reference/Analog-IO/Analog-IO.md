@@ -14,19 +14,18 @@ or 5V), and `Vmeas` the voltage to measure
 
 
 ## Commands
-- Standard
-  - [ADC_init()](ADC_init)
-  - [ADC_measure()](ADC_measure)
-  - [ADC_set_channel()](ADC_set_channel)
-  - [ADC_get_channel()](ADC_get_channel)
-  - [ADC_start_conversion()](ADC_start_conversion)
-  - [ADC_stop_conversion()](ADC_stop_conversion)
-  - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
-  - [ADC_get_result()](ADC_get_result)
-  - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)
 
-- Interrupts (`#define USE_ADC_ISR` in config.h)
-  - [ADC_enable_interrupt()](ADC_enable_interrupt)
-  - [ADC_disable_interrupt()](ADC_disable_interrupt)
-  - [ADC_ISR()](ADC_ISR)
+- [ADC_init()](ADC_init)
+- [ADC_measure()](ADC_measure)
+- [ADC_set_channel()](ADC_set_channel)
+- [ADC_get_channel()](ADC_get_channel)
+- [ADC_start_conversion()](ADC_start_conversion)
+- [ADC_stop_conversion()](ADC_stop_conversion)
+- [ADC_check_conversion_flag()](ADC_check_conversion_flag)
+- [ADC_get_result()](ADC_get_result)
+- [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)
+- [ADC_enable_interrupt()](ADC_enable_interrupt)
+- [ADC_disable_interrupt()](ADC_disable_interrupt)
+----------
+- [ADC_ISR()](ADC_ISR)
 

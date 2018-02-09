@@ -19,8 +19,9 @@ Notes:
 
 - defined in `gpio.h`
 - auto-loaded in `main_general.h`
-- in `config.h` set `#define USE_PORTx_ISR` (x=`A..F`) for single port, or `#define USE_PORT_ISR` for all EXINT-capable ports `PA..PF`. Note that for each activated port, a respective interrupt service routine is required.
-- for the `TLI` capable pin, e.g. `PD7`, use command [configEdgeTLI()](configEdgeTLI) instead
+- in `config.h` set `#define USE_PORTx_ISR` (x=`A..F`) for the respective GPIO port. For each 
+  activated port, a respective interrupt service routine [PORTx_ISR()](PORTx_ISR) is required.
+- for the `TLI` capable pin, e.g. `PD7`, use command [configEdgeTLI()](configEdgeTLI) and [TLI_ISR()](TLI_ISR) instead
 
 
 ## Syntax

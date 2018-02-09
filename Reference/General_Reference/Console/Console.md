@@ -10,6 +10,7 @@ The below commands are not auto-loaded in Arduino-like projects, i.e. which incl
 
 
 ## Commands
+
 - [putcharAttach()](putcharAttach)
 - [putcharDetach()](putcharDetach)
 - [getcharAttach()](getcharAttach)

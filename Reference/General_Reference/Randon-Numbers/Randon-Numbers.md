@@ -12,6 +12,7 @@ or microseconds between two user inputs.
 
 
 ## Commands
+
 - [randomSeed()](randomSeed)
 - [random()](random)
 - [randomIn()](randomIn)

@@ -2,12 +2,13 @@
 <!--- ADC_ISR() description  --->
 <!--- ---------------------  --->
 
-back to [Command Reference](Command-Reference) / [Analog-IO](Analog-IO)
+back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
 
 # Description
 
 Implementation of ADC end-of-conversion (EOC) interrupt service routine for continuous conversion (see [ADC_init()](ADC_init)). 
-If ADC interrupt is enabled, interrupt service routine `ADC_ISR()` is automatically called after each ADC conversion.
+If ADC interrupt is enabled via [ADC_enable_interrupt()](ADC_enable_interrupt), interrupt service routine `ADC_ISR()` is 
+automatically called after each ADC conversion.
 
 Notes:
   - Only pins marked as `AINx` in respective device datasheet have ADC capability.
@@ -29,7 +30,7 @@ Notes:
 
 ## Syntax
 
-ADC_ISR()
+ISR_HANDLER(ADC_ISR, __ADC_VECTOR__)
 
 
 ## Parameters
@@ -92,22 +93,9 @@ The below code measures pins `AIN0..7` in background every 1s.
 - [General_Examples/ADC_Continuous_with_ISR](https://github.com/gicking/STM8_templates/tree/master/Projects/General_Examples/ADC_Continuous_with_ISR)
 
 
-## Notes and Warnings
-
-To **avoid damage**
-- do not expose I/Os to voltages outside [-0.3V; Vdd+0.3V], else limit injection currents to the specificied limits 
-
-
 ## See also
 
   - [ADC_init()](ADC_init)
-  - [ADC_measure()](ADC_measure)
-  - [ADC_set_channel()](ADC_set_channel)
-  - [ADC_get_channel()](ADC_get_channel)
-  - [ADC_start_conversion()](ADC_start_conversion)
-  - [ADC_stop_conversion()](ADC_stop_conversion)
-  - [ADC_check_conversion_flag()](ADC_check_conversion_flag)
-  - [ADC_get_result()](ADC_get_result)
   - [ADC_reset_conversion_flag()](ADC_reset_conversion_flag)
   - [ADC_enable_interrupt()](ADC_enable_interrupt)
   - [ADC_disable_interrupt()](ADC_disable_interrupt)

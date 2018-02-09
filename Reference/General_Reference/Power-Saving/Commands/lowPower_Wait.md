@@ -6,9 +6,11 @@ back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
 
 # Description
 
-Enter the STM8 `WAIT` low-power mode. In this mode only the CPU is stopped, while all clocks and peripherals remain active. As a consequence:
+Enter the STM8 `WAIT` low-power mode. In this mode only the CPU is stopped, while all clocks and 
+peripherals remain active. As a consequence:
   - any peripheral interrupt can wake the device, e.g. serial interfaces
   - current consumption is in the (low) mA range
+
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
@@ -75,12 +77,11 @@ The below function counts number of falling edges on pin PE5 in low-power mode.
 
 ## Notes and Warnings
 
-- to decrease power consumption in active mode, disable unused peripherals and clock down the core (both not yet supported)
+- to decrease power consumption in active mode, disable unused peripherals and clock down the core (not yet supported)
 
 
 ## See also
 
-  - [lowPower_HaltAWU()](lowPower_HaltAWU)
   - [lowPower_Halt()](lowPower_Halt)
-
+  - [lowPower_HaltAWU()](lowPower_HaltAWU)
 

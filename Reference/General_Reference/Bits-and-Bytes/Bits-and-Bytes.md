@@ -6,6 +6,7 @@ All below commands are auto-loaded in Arduino-like projects, i.e. which include 
 
 
 ## Commands
+
 - [bit()](bit)
 - [bitClear()](bitClear)
 - [bitRead()](bitRead)

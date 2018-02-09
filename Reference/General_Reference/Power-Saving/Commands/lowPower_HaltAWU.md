@@ -6,19 +6,22 @@ back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
 
 # Description
 
-Enter the STM8 `HALT` low-power mode with auto-wake (AWU) enabled. In this mode the CPU clock and all peripherals (except AWU) are stopped, main regulator is disabled and flash is put to sleep mode. In contrast to [lowPower_Halt()](lowPower_Halt) the AWU is active and configured as wake source. Consequence:
+Enter the STM8 `HALT` low-power mode with auto-wake (AWU) enabled. 
+
+The AWU feature is very useful for battery-powered devices which need to perform regular tasks at low power consumption. 
+In this mode the CPU clock and all peripherals (except AWU) are stopped, main regulator is disabled and flash is put to sleep mode. 
+In contrast to [lowPower_Halt()](lowPower_Halt) the AWU is active and configured as wake source. Consequence:
   - AWU or external pin interrupts can wake the device
   - current consumption is in the (medium) uA range
 
-Note that resetting this flag via [AWU_resetFlag()](AWU_resetFlag) is mandatory (see example)! 
+Note that resetting this flag via [AWU_resetFlag()](AWU_resetFlag) and interrupt function [AWU_ISR()](AWU_ISR) are mandatory (see example)! 
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
 - defined in `low-power.h`
 - **not** loaded by `main_general.h`
-- a custom AWU interrupt is required. Set `#define USE_AWU_ISR` in `config.h`, and implement
-  interrupt function `AWU_ISR` (see example)
+- set `#define USE_AWU_ISR` in `config.h`, and implement interrupt function [AWU_ISR()](AWU_ISR)` to (at least) reset the AWU flag (see example)
 
 
 ## Syntax
@@ -75,7 +78,7 @@ The below function toggles pin PD0 every second with minimal power consumption.
 - **function requires the AWU interrupt to be implemented** (see example).
 - to decrease power consumption in active mode, disable unused peripherals and clock down the core (both not yet supported)
 - AWU uses uncalibrated 128kHz LSI clock. More accurate timing can be reached by measuring the  LSI clock with
-  the more accurate HSI or HSE clock during the wake phases (bot yet supported). 
+  the more accurate HSI or HSE clock during the wake phases (not yet supported). 
 
 
 ## See also
@@ -83,5 +86,5 @@ The below function toggles pin PD0 every second with minimal power consumption.
   - [lowPower_Wait()](lowPower_Wait)
   - [lowPower_Halt()](lowPower_Halt)
   - [AWU_resetFlag()](AWU_resetFlag)
-
+  - [AWU_ISR()](AWU_ISR)
 

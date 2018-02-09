@@ -6,10 +6,13 @@ back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
 
 # Description
 
-Reset auto-wakeup (AWU) flag after wake from STM8 "Active Halt" mode. Note that resetting this flag is mandatory (see example)! 
+Reset auto-wakeup (AWU) flag after wake from STM8 "Active Halt" mode. This is mandatory when using the AWU (see example).
 
-The AWU feature is very useful for battery-powered devices which need to
-perform regular tasks at low power consumption. 
+The AWU feature is very useful for battery-powered devices which need to perform regular tasks at low power consumption. 
+In this mode the CPU clock and all peripherals (except AWU) are stopped, main regulator is disabled and flash is put to sleep mode. 
+In contrast to [lowPower_Halt()](lowPower_Halt) the AWU is active and configured as wake source. Consequence:
+  - AWU or external pin interrupts can wake the device
+  - current consumption is in the (medium) uA range
 
 
 ## Inclusion
@@ -17,8 +20,7 @@ perform regular tasks at low power consumption.
 
 - defined in `low-power.h`
 - **not** loaded by `main_general.h`
-- a custom AWU interrupt is required. Set `#define USE_AWU_ISR` in `config.h`, and implement
-  interrupt function `AWU_ISR` (see example)
+- set `#define USE_AWU_ISR` in `config.h`, and implement interrupt function [AWU_ISR()](AWU_ISR)` to (at least) reset the AWU flag (see example)
 
 
 ## Syntax
@@ -81,5 +83,5 @@ The below function toggles pin PD0 every second with minimal power consumption.
 ## See also
 
   - [lowPower_HaltAWU()](lowPower_HaltAWU)
-
+  - [AWU_ISR()](AWU_ISR)
 

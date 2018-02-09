@@ -6,7 +6,8 @@ back to [Command Reference](Command-Reference) / [Power-Saving](Power-Saving)
 
 # Description
 
-Enter the STM8 `HALT` low-power mode. In this mode all clocks and peripherals are stopped, main regulator is disabled and flash is put to sleep mode. As a consequence:
+Enter the STM8 `HALT` low-power mode. In this mode all clocks and peripherals are stopped, main regulator 
+is disabled and flash is put to sleep mode. As a consequence:
   - only external pin interrupts can wake the device
   - current consumption is in the (low) uA range
 
@@ -75,12 +76,11 @@ The below function counts number of falling edges on pin PE5 in low-power mode.
 
 ## Notes and Warnings
 
-- to decrease power consumption in active mode, disable unused peripherals and clock down the core (both not yet supported)
+- to decrease power consumption in active mode, disable unused peripherals and clock down the core (not yet supported)
 
 
 ## See also
 
   - [lowPower_Wait()](lowPower_Wait)
   - [lowPower_HaltAWU()](lowPower_HaltAWU)
-
 

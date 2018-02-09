@@ -6,11 +6,13 @@ The "standard" Arduino commands below are auto-loaded in Arduino-like projects, 
 
 
 ## Commands
+
 ### No Interrupts / Timers
   - [sw_delay()](sw_delay)
   - [sw_delayMicroseconds()](sw_delayMicroseconds)
   - [sw_delayNOP()](sw_delayNOP)
-### With Interrupts / Timers
+
+### With Interrupts / Timer
   - [delay()](delay)
   - [delayMicroseconds()](delayMicroseconds)
   - [millis()](millis)
@@ -25,4 +27,6 @@ The "standard" Arduino commands below are auto-loaded in Arduino-like projects, 
   - [getStopwatch()](getStopwatch)
   - [startClock()](startClock)
   - [stopClock()](stopClock)
+----------
+  - [TIM4_UPD_ISR()](TIM4_UPD_ISR)
 
