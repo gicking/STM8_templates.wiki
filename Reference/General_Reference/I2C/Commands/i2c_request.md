@@ -30,12 +30,11 @@ i2c_request(addr,num,buf)
 ## Parameters
 
 - input: 
-  - addr: I2C address of slave to send data to (byte)
-  - num: number of bytes to send (byte)
-  - buf: buffer to send (byte array)
+  - addr: I2C address of slave to get data from (uint8_t)
+  - num: number of bytes to receive (uint8_t)
   
 - output: 
-  - none
+  - buf: buffer for received data (uint8_t array)
   
   
 ## Returns

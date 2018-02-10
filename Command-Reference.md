@@ -15,9 +15,10 @@ reference for details.
 - [Time](Time) Keeping Functions
 - [Math](Math) Functions
 - [Characters](Characters) Checking
-- [Random Number](Randon-Numbers) Generation
+- [Random Number](Random-Numbers) Generation
 - [Bits and Bytes](Bits-and-Bytes) Manipulation
 - [Interrupt](Interrupt) Handling
+- [Serial](Serial) UART Communication
 - [Console](Console) Input and Output
 - [Misc](Misc) Low-Level Commands
 - [Beeper](Beeper) Control

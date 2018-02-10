@@ -57,7 +57,7 @@ The below prints scales the raw 10-bit ADC values to 0..5000mV range.
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     #include "adc2.h"
     

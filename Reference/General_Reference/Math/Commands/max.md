@@ -47,7 +47,7 @@ The below code finds the maximum and minimum random number and prints it.
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     
     long   minVal=INT32_MAX, maxVal=INT32_MIN;

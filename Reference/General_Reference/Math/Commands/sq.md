@@ -48,7 +48,7 @@ The below code prints a table for y=x*x. Note that the example requires option `
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     
     void setup() {

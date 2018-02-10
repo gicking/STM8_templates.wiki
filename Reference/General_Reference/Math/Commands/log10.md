@@ -44,7 +44,7 @@ The below code prints a table for y=log10(x). Note that the example requires opt
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     
     void setup() {

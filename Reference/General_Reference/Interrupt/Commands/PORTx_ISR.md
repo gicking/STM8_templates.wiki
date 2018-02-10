@@ -6,15 +6,19 @@ back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
 
 # Description
 
-Implementation of top-level pin interrupt (TLI), i.e. pin interrupt. Note that, in contrast to port 
-interrupts, a TLI acts only on one pin.
+Implementation of external port interrupt (EXINT). Note that, in contrast to [pin interrupts](TLI_ISR), 
+a port interrupt acts per all activated pins of a port (0..7). 
 
-If TLI interrupt is enabled, interrupt service routine `TLI_ISR()` is automatically called on respective edge is 
-detected on TLI pin. See respective device datasheet for details.
+If EXINT interrupt is enabled for a port & pin, interrupt service routine `PORTx_ISR()` (`x=A..F`) is 
+automatically called if the selected edge is detected on the pin.
+
+Not all ports are EXINT capable. See respective device datasheet for details.
 
 Notes:
-  - to enable the TLI interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` 
+  - to enable the EXINT interrupt for a pin, it has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` 
     via [pinMode()](pinMode) or [portMode()](portMode)
+  - edge sensitivity is configured via [configEdgeExint()](configEdgeExint). Edge sensitivity is per port.
+  - use edge sensitivity `LOW` with care, e.g. disable EXINT in ISR. Else a port pin with static low level can stall the device
   - global interrupts must also be enabled, see [interrupts()](interrupts)
 
 
@@ -23,7 +27,7 @@ Notes:
 
 - defined in `gpio.h`
 - auto-loaded in `main_general.h`
-- in `config.h` set `#define USE_TLI_ISR`
+- in `config.h` set `#define USE_PORTx_ISR` (x=`A..F`) for the respective GPIO port
 
 
 ## Syntax
@@ -89,8 +93,8 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 ## Notes and Warnings
 
 - before changing the edge sensitivity, globally disable interrupts via [noInterrupts()](noInterrupts). Re-enable them afterwards via [interrupts()](interrupts).
-- to use EXTIs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
-- use port edge sensitivity `LOW` with care, e.g. disable in ISR. Else a port pin with static low level can stall the device
+- to use EXINTs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
+- use port edge sensitivity `LOW` with care, e.g. disable EXINT in ISR. Else a port pin with static low level can stall the device
 
 To **avoid damage**
 - do not expose I/Os to voltages outside [-0.3V; Vdd+0.3V], else limit injection currents to the specificied limits 

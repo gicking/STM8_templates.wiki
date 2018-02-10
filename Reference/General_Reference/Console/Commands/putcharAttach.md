@@ -6,8 +6,9 @@ back to [Command Reference](Command-Reference) / [Console](Console)
 
 # Description
 
-Set output function used by `putchar()`from `stdio.h`. Is e.g. used by `printf()` for writing output via UART.
-This function allows to connect an arbitrary interface, e.g. UART or SPI, to a standard user outputs.
+Connects `putchar()` used by `stdio.h` to a physical interface. Is e.g. used by `printf()` for writing
+strings via UART. This function allows program output via arbitrary interface, e.g. UART or SPI, using
+`stdio.h` output routines.
 
 
 ## Inclusion
@@ -45,7 +46,7 @@ The below code preiodically prints the time via UART and `putchar()` / `printf()
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"    // board-independent main
-    #include "uart1_blocking.h"  // minimal UART1 communication
+    #include "uart1.h"           // UART1 communication
     #include "putchar.h"         // for printf()
 
     void setup() {

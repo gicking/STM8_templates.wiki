@@ -7,7 +7,7 @@ back to [Command Reference](Command-Reference) / [Console](Console)
 # Description
 
 Reset input function for `getchar()` to dummy. Is e.g. used by `gets()` for reading strings via UART.
-This function allows to disconnect an arbitrary interface, e.g. UART or SPI, from a for standard user inputs.
+This function disconnects the physical interface, e.g. UART or SPI, from `stdio.h` input routines.
 
 
 ## Inclusion
@@ -45,12 +45,12 @@ The below code reads one user input via UART and `gets()`. Afterwards release ag
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"    // board-independent main
-    #include "uart1_blocking.h"  // minimal UART1 communication
+    #include "uart1.h"           // UART1 communication
     #include "getchar.h"         // for gets()
 
     void setup() {
       UART1_begin(115200);
-      getcharAttach(UART1_readBlock);
+      getcharAttach(UART1_read);
     } // setup
 
     void loop() {

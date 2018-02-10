@@ -43,7 +43,7 @@ The below code prints a table of angles in degrees and radians. Note that the ex
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     
     void setup() {

@@ -7,7 +7,7 @@ back to [Command Reference](Command-Reference) / [Console](Console)
 # Description
 
 Reset output function for `putchar()` to dummy. Is e.g. used by `printf()` for writing output via UART.
-This function allows to disconnect an arbitrary interface, e.g. UART or SPI, from a standard user outputs.
+This function disconnects the physical interface, e.g. UART or SPI, from `stdio.h` output routines.
 
 
 ## Inclusion
@@ -45,7 +45,7 @@ The below code preiodically prints the time via UART and `putchar()` / `printf()
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"    // board-independent main
-    #include "uart1_blocking.h"  // minimal UART1 communication
+    #include "uart1.h"           // UART1 communication
     #include "putchar.h"         // for printf()
 
     void setup() {

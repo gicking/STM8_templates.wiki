@@ -49,9 +49,9 @@ The below code prints the values from -10..10, clipped to [-5;5].
 
 <!--- start indent with 4 spaces for formating as code  --->
 
-    #include "main_general.h"    // board-independent main
-    #include "uart1_blocking.h"  // minimal UART1 communication
-    #include "putchar.h"         // for printf()
+    #include "main_general.h"
+    #include "uart1.h"
+    #include "putchar.h"
         
     void setup()
     {

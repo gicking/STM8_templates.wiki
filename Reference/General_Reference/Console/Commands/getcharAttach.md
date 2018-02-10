@@ -6,8 +6,9 @@ back to [Command Reference](Command-Reference) / [Console](Console)
 
 # Description
 
-Set input function used by `getchar()`from `stdio.h`. Is e.g. used by `gets()` for reading strings via UART.
-This function allows to connect an arbitrary interface, e.g. UART or SPI, to a standard user inputs.
+Connect `getchar()` used by `stdio.h` to a physical interface. Is e.g. used by `gets()` for reading
+strings via UART. This function allows user input via an arbitrary interface, e.g. UART or SPI, using 
+`stdio.h` input routines.
 
 
 ## Inclusion
@@ -45,12 +46,12 @@ The below code reads user input via UART and `getchar()` / `gets()`.
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"    // board-independent main
-    #include "uart1_blocking.h"  // minimal UART1 communication
+    #include "uart1.h"           // UART1 communication
     #include "getchar.h"         // for gets()
 
     void setup() {
       UART1_begin(115200);
-      getcharAttach(UART1_readBlock);
+      getcharAttach(UART1_read);
     } // setup
 
     void loop() {

@@ -6,12 +6,14 @@ back to [Command Reference](Command-Reference) / [Digital-IO](Digital-IO)
 
 # Description
 
-Function to set the edge sensitivity for the external port interrupt (EXTI). 
+Function to set the edge sensitivity for the external port interrupt (EXINT). 
 Note that for port interrupts, all 8 port pins share the same edge sensitivity.
 
 Notes:
-  - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of a static low pin, change edge sensitivity prior to enabling the external interrupt.
-  - to enable an external interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
+  - after reset edge sensitivity of all ports is `LOW`. To avoid stalling the device in case of a static low pin, 
+    change edge sensitivity prior to enabling the external interrupt.
+  - to enable an external interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` 
+    via [pinMode()](pinMode) or [portMode()](portMode)
 
 
 ## Inclusion
@@ -34,10 +36,10 @@ configExintEdge(pPort, sensitivity);
 - input: 
   - pPort:       address of port to configure, e.g. `&PORT_A`
   - sensitivity: edge sensitivity to set
-    - `LOW`                      : EXTI on low level. Warning: **can stall device on pin static low**
-    - `CHANGE`                   : EXTI on both edges
-    - `RISING`                   : EXTI on rising edge
-    - `FALLING`                  : EXTI on falling edge
+    - `LOW`                      : EXINT on low level. Warning: **can stall device on pin static low**
+    - `CHANGE`                   : EXINT on both edges
+    - `RISING`                   : EXINT on rising edge
+    - `FALLING`                  : EXINT on falling edge
 
 - output: 
   - none
@@ -87,8 +89,8 @@ The below code counts the number of falling edges on pin PE5 (without debounce).
 ## Notes and Warnings
 
 - before changing the edge sensitivity, globally disable interrupts via [noInterrupts()](noInterrupts). Re-enable them afterwards via [interrupts()](interrupts).
-- to use EXTIs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
-- use port edge sensitivity `LOW` with care, e.g. disable in ISR. Else a port pin with static low level can stall the device
+- to use EXINTs the respective pins must also be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` via [pinMode()](pinMode) or [portMode()](portMode)
+- use port edge sensitivity `LOW` with care, e.g. disable EXINT in ISR. Else a port pin with static low level can stall the device
 
 To **avoid damage**
 - do not expose I/Os to voltages outside [-0.3V; Vdd+0.3V], else limit injection currents to the specificied limits 

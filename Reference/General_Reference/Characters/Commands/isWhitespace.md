@@ -45,7 +45,7 @@ The below code reads a char from the terminal and checks for `isWhitespace()`.
 <!--- start indent with 4 spaces for formating as code  --->
 
     #include "main_general.h"
-    #include "uart1_blocking.h"
+    #include "uart1.h"
     #include "putchar.h"
     
     void setup() {

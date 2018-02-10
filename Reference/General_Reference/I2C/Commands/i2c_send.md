@@ -28,9 +28,9 @@ i2c_send(addr,num,buf)
 ## Parameters
 
 - input: 
-  - addr: I2C address of slave to send data to (byte)
-  - num: number of bytes to send (byte)
-  - buf: buffer to send (byte array)
+  - addr: I2C address of slave to send data to (uint8_t)
+  - num: number of bytes to send (uint8_t)
+  - buf: buffer to send (uint8_t array)
   
 - output: 
   - none

@@ -6,15 +6,18 @@ back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
 
 # Description
 
-Implementation of top-level pin interrupt (TLI), i.e. pin interrupt. Note that, in contrast to port 
-interrupts, a TLI acts only on one pin.
+Implementation of top-level pin interrupt (TLI). Note that, in contrast to [port interrupts](PORTx_ISR), 
+a TLI acts only per pin. 
 
-If TLI interrupt is enabled, interrupt service routine `TLI_ISR()` is automatically called on respective edge is 
-detected on TLI pin. See respective device datasheet for details.
+If TLI interrupt is enabled for a pin, interrupt service routine `TLI_ISR()` is automatically called if the
+selected edge is detected on the pin.
+
+Generally only one pin of an STM8 is TLI interrupt capable. See respective device datasheet for details.
 
 Notes:
   - to enable the TLI interrupt, the respective pin has be configured as `INPUT_INTERRUPT` or `INPUT_PULLUP_INTERRUPT` 
     via [pinMode()](pinMode) or [portMode()](portMode)
+  - edge sensitivity is configured via [configEdgeTLI()](configEdgeTLI)
   - global interrupts must also be enabled, see [interrupts()](interrupts)
 
 
