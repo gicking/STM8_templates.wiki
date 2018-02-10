@@ -18,7 +18,7 @@ Notes:
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `timer4.h`
+- defined in `stm8_interrupt_vector.h`
 - auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_TIM4_UPD_ISR`
 

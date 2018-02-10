@@ -68,24 +68,24 @@ The naming convention for an interrupt `XYZ` is:
   - declaration : `#define USE_XYZ_ISR` in `config.h`
 
 
-| Interrupt                | Comment                             |
-| ------------------------ | ----------------------------------- |
-| [TLI](TLI_ISR)           | pin interrupt                       |
-| [AWU](AWU_ISR)           | auto-wake (mandatory for AWU)       |
-| CLK                      | clock failure                       |
-| [PORTA](PORTx_ISR)       | port A external interrupt           |
-| [PORTB](PORTx_ISR)       | port B external interrupt           |
-| [PORTC](PORTx_ISR)       | port C external interrupt           |
-| [PORTD](PORTx_ISR)       | port D external interrupt           |
-| [PORTE](PORTx_ISR)       | port E external interrupt           |
-| [PORTF](PORTx_ISR)       | port F externalinterrupt            |
-| x[UART1_TXE](UART1_TXE)   | UART1 transmit buffer empty         |
-| x[UART1_RXF](UART1_RXF)   | UART1 receive buffer full           |
-| UART234_TXE              | UART2/3/4 transmit buffer empty     |
-| UART234_RXF              | UART2/3/4 receive buffer full       |
+| Interrupt                      | Comment                             |
+| ------------------------------ | ----------------------------------- |
+| [TLI](TLI_ISR)                 | pin interrupt                       |
+| [AWU](AWU_ISR)                 | auto-wake (mandatory for AWU)       |
+| CLK                            | clock failure                       |
+| [PORTA](PORTx_ISR)             | port A external interrupt           |
+| [PORTB](PORTx_ISR)             | port B external interrupt           |
+| [PORTC](PORTx_ISR)             | port C external interrupt           |
+| [PORTD](PORTx_ISR)             | port D external interrupt           |
+| [PORTE](PORTx_ISR)             | port E external interrupt           |
+| [PORTF](PORTx_ISR)             | port F externalinterrupt            |
+| [UART1_TXE](UART1_TXE_ISR)     | UART1 transmit buffer empty         |
+| [UART1_RXF](UART1_RXF_ISR)     | UART1 receive buffer full           |
+| [UART234_TXE](UART234_RXF_ISR) | UART2/3/4 transmit buffer empty     |
+| [UART234_RXF](UART234_RXF_ISR) | UART2/3/4 receive buffer full       |
 | SPI                      | SPI transfer complete               |
 | I2C                      | I2C transmit complete               |
-| [ADC](ADC_ISR)           | ADC conversion ready                |
+| [ADC](ADC_ISR)                 | ADC conversion ready                |
 | CAN_RX        | CAN bus data receive                |
 | CAN_TX        | CAN bus data send                   |
 | TIM1_UPD      | timer 1 update                      |
@@ -94,7 +94,7 @@ The naming convention for an interrupt `XYZ` is:
 | TIM2_CAPCOM   | timer 2 capture/compare             |
 | TIM3_UPD      | timer 3 update                      |
 | TIM3_CAPCOM   | timer 3 capture/compare             |
-| [TIM4_UPD](TIM4_UPD_ISR)  | timer 4 update (used for SW clock) |
+| [TIM4_UPD](TIM4_UPD_ISR)       | timer 4 update (used for SW clock) |
 | TIM5_UPD      | timer 5 update                      |
 | TIM5_CAPCOM   | timer 5 capture/compare             |
 | TIM6_UPD      | timer 6 update                      |

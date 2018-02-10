@@ -7,7 +7,7 @@ back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
 # Description
 
 Implementation of UART1 receive buffer full (RXF) interrupt service routine for background reception (see [Serial](Serial)). 
-If UART1 receive interrupt is enabled via [UART1_enable_receive_interrupt()](UART1_enable_receive_interrupt), interrupt
+If UART1 receive interrupt is enabled via [UART1_enable_receive_interrupt()](UARTx_enable_receive_interrupt), interrupt
 service routine `UART1_RXF_ISR()` is automatically called when a byte is received.
 
 Notes:
@@ -17,8 +17,8 @@ Notes:
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `uart1.h`
-- **not** loaded by `main_general.h`
+- defined in `stm8_interrupt_vector.h`
+- auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_UART1_RXF_ISR`, and implement the interrupt routine `UART1_RXF_ISR`
 
 
@@ -82,9 +82,9 @@ an LED toggles.
 
 ## See also
 
-  - [UART1_begin()](UART1_begin)
-  - [UART1_read()](UART1_read)
-  - [UART1_enable_receive_interrupt()](UART1_enable_receive_interrupt)
-  - [UART1_disable_receive_interrupt()](UART1_disable_receive_interrupt)
+  - [UARTx_begin()](UARTx_begin)
+  - [UARTx_read()](UARTx_read)
+  - [UARTx_enable_receive_interrupt()](UARTx_enable_receive_interrupt)
+  - [UARTx_disable_receive_interrupt()](UARTx_disable_receive_interrupt)
   - [UART1_TXE_ISR](UART1_TXE_ISR)
 

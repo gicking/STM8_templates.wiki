@@ -18,8 +18,8 @@ Notes:
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `low-power.h`
-- **not** loaded by `main_general.h`
+- defined in `stm8_interrupt_vector.h`
+- auto-loaded in `main_general.h`
 - set `#define USE_AWU_ISR` in `config.h`, and implement interrupt function `AWU_ISR()` to (at least) reset the AWU flag (see example)
 
 

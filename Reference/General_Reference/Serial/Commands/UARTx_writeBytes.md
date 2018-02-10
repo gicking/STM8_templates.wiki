@@ -1,34 +1,36 @@
 <!--- ---------------------  --->
-<!--- UART1_begin() description  --->
+<!--- UARTx_writeBytes() description  --->
 <!--- ---------------------  --->
 
 back to [Command Reference](Command-Reference) / [Serial](Serial)
 
 # Description
 
-configure UART1 baudrate and enables sender/receiver. Use `8N1` byte format (1 start bit, 8 data bits, 1 stop bit; no parity, no flow control), like `Serial.begin()` in [Arduino](https://www.arduino.cc/).
+blocking send array of bytes via UARTx (x=1..4). Prior to sending UART communication
+must be configured via [UARTx_begin()](UARTx_begin).
 
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `uart1.h`
+- defined in `uartx.h` (x=1..4)
 - **not** loaded by `main_general.h`
-- for UART1 receive interrupt set `#define USE_UART1_RXF_ISR` in `config.h`. The corresponding
-  interrupt function name is `UART1_RXF_ISR`
-- for UART1 send interrupt set `#define USE_UART1_TXE_ISR` in `config.h`. The corresponding
-  interrupt function name is `UART1_TXE_ISR`
+- for UART1 send interrupt set `#define USE_UARTx_TXE_ISR` in `config.h`. The corresponding
+  interrupt function name is `UARTx_TXE_ISR`
+- for UART2,3,4 send interrupt set `#define USE_UART234_TXE_ISR` in `config.h`. The corresponding
+  interrupt function name is `UART234_TXE_ISR`
 
 
 ## Syntax
 
-UART1_begin(BR)
+UART1_write(num,buf)
 
 
 ## Parameters
 
 - input: 
-  - BR: communication baudrate in Baud (unsigned long)
+  - num: number of bytes to send (uint8_t)
+  - buf: byte array to send (char)
   
 - output: 
   - none
@@ -41,7 +43,7 @@ UART1_begin(BR)
 
 ## Example Code
 
-The below function echoes bytes received via UART1
+The below function periodically sends 5 bytes to UART1
 
 <!--- start indent with 4 spaces for formating as code  --->
 
@@ -53,8 +55,9 @@ The below function echoes bytes received via UART1
     }
 
     void loop() {
-      if (UART1_available())
-        UART1_write(UART1_read());
+      char buf[5] = {'1','2','3','\r','\n'};
+      UART1_writeBytes(5,buf);
+      delay(1000);
     }
     
 <!--- end indent  --->
@@ -62,14 +65,13 @@ The below function echoes bytes received via UART1
 
 ## Relevant Tutorial
 
-- [General_Examples/echo_UART](https://github.com/gicking/STM8_templates/tree/master/Projects/muBoard_Examples/General_Examples/echo_UART)
-
+- _tdb_
 
 ## See also
 
+  - [UART1_begin()](UART1_begin)
   - [UART1_end()](UART1_end)
   - [UART1_write()](UART1_write)
-  - [UART1_writeBytes()](UART1_writeBytes)
   - [UART1_available()](UART1_available)
   - [UART1_read()](UART1_read)
   - [UART1_enable_send_interrupt()](UART1_enable_send_interrupt)
@@ -78,4 +80,6 @@ The below function echoes bytes received via UART1
   - [UART1_disable_receive_interrupt()](UART1_disable_receive_interrupt)
   - [UART1_TXE_ISR](UART1_TXE_ISR)
   - [UART1_RXF_ISR](UART1_RXF_ISR)
+  - [UART234_TXE_ISR](UART234_TXE_ISR)
+  - [UART234_RXF_ISR](UART234_RXF_ISR)
 

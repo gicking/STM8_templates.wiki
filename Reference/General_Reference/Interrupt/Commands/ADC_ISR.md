@@ -23,8 +23,8 @@ Notes:
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `adc.h`
-- **not** loaded by `main_general.h`
+- defined in `stm8_interrupt_vector.h`
+- auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_ADC_ISR`, and implement the interrupt routine `ADC_ISR()`
 
 

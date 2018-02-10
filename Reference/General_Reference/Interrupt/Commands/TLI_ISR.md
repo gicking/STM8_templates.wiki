@@ -24,7 +24,7 @@ Notes:
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `gpio.h`
+- defined in `stm8_interrupt_vector.h`
 - auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_TLI_ISR`
 

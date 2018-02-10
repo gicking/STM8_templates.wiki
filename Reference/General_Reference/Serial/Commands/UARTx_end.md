@@ -1,25 +1,25 @@
 <!--- ---------------------  --->
-<!--- UART1_end() description  --->
+<!--- UARTx_end() description  --->
 <!--- ---------------------  --->
 
 back to [Command Reference](Command-Reference) / [Serial](Serial)
 
 # Description
 
-disables UART1 sender and receiver. Re-enable is via [UART1_begin()](UART1_begin). 
+disables UARTx (x=1..4) sender and receiver. Re-enable via [UARTx_begin()](UARTx_begin). 
 
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `uart1.h`
+- defined in `uartx.h` (x=1..4)
 - **not** loaded by `main_general.h`
 - no `#define` required
 
 
 ## Syntax
 
-UART1_end()
+UARTx_end()
 
 
 ## Parameters
@@ -51,7 +51,7 @@ The below function echoes 1 byte received via UART1, then disables communication
 
     void loop() {
       if (UART1_available()) {
-        UART1_write(UART1_read());
+        UART1_write(UARTx_read());
         UART1_end();
       }
     }
@@ -66,15 +66,17 @@ The below function echoes 1 byte received via UART1, then disables communication
 
 ## See also
 
-  - [UART1_begin()](UART1_begin)
-  - [UART1_write()](UART1_write)
-  - [UART1_writeBytes()](UART1_writeBytes)
-  - [UART1_available()](UART1_available)
-  - [UART1_read()](UART1_read)
-  - [UART1_enable_send_interrupt()](UART1_enable_send_interrupt)
-  - [UART1_disable_send_interrupt()](UART1_disable_send_interrupt)
-  - [UART1_enable_receive_interrupt()](UART1_enable_receive_interrupt)
-  - [UART1_disable_receive_interrupt()](UART1_disable_receive_interrupt)
+  - [UARTx_begin()](UARTx_begin)
+  - [UARTx_write()](UARTx_write)
+  - [UARTx_writeBytes()](UARTx_writeBytes)
+  - [UARTx_available()](UARTx_available)
+  - [UARTx_read()](UARTx_read)
+  - [UARTx_enable_send_interrupt()](UARTx_enable_send_interrupt)
+  - [UARTx_disable_send_interrupt()](UARTx_disable_send_interrupt)
+  - [UARTx_enable_receive_interrupt()](UARTx_enable_receive_interrupt)
+  - [UARTx_disable_receive_interrupt()](UARTx_disable_receive_interrupt)
   - [UART1_TXE_ISR](UART1_TXE_ISR)
   - [UART1_RXF_ISR](UART1_RXF_ISR)
+  - [UART234_TXE_ISR](UART234_TXE_ISR)
+  - [UART234_RXF_ISR](UART234_RXF_ISR)
 

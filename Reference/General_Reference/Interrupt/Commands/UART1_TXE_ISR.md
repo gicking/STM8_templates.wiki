@@ -7,19 +7,19 @@ back to [Command Reference](Command-Reference) / [Interrupt](Interrupt)
 # Description
 
 Implementation of UART1 transmit buffer empty (TXE) interrupt service routine for background sending (see [Serial](Serial)). 
-If UART1 send interrupt is enabled via [UART1_enable_send_interrupt()](UART1_enable_send_interrupt), interrupt service routine `UART1_TXE_ISR()` is automatically called after shift buffer is free.
+If UART1 send interrupt is enabled via [UART1_enable_send_interrupt()](UARTx_enable_send_interrupt), interrupt service routine `UART1_TXE_ISR()` is automatically called after shift buffer is free.
 
 Notes:
   - global interrupts must also be enabled, see [interrupts()](interrupts)
   - to avoid stalling the device, disable the UART1_TXE interrupt via 
-    [UART1_disable_send_interrupt()](UART1_disable_send_interrupt), if no data is pending
+    [UART1_disable_send_interrupt()](UARTx_disable_send_interrupt), if no data is pending
   
 
 ## Inclusion
 <!--- declare header to include and #define required  --->
 
-- defined in `uart1.h`
-- **not** loaded by `main_general.h`
+- defined in `stm8_interrupt_vector.h`
+- auto-loaded in `main_general.h`
 - in `config.h` set `#define USE_UART1_TXE_ISR`, and implement the interrupt routine `UART1_TXE_ISR`
 
 
@@ -83,9 +83,9 @@ an LED toggles.
 
 ## See also
 
-  - [UART1_begin()](UART1_begin)
-  - [UART1_write()](UART1_write)
-  - [UART1_enable_send_interrupt()](UART1_enable_send_interrupt)
-  - [UART1_disable_send_interrupt()](UART1_disable_send_interrupt)
+  - [UARTx_begin()](UARTx_begin)
+  - [UARTx_write()](UARTx_write)
+  - [UARTx_enable_send_interrupt()](UARTx_enable_send_interrupt)
+  - [UARTx_disable_send_interrupt()](UARTx_disable_send_interrupt)
   - [UART1_RXF_ISR](UART1_RXF_ISR)
 
