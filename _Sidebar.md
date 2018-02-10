@@ -23,7 +23,6 @@
     - [Misc Low-Level](Misc)
     - [Beeper](Beeper)
     - [Power Saving](Power-Saving)
-    - UART/Serial
     - [I2C/Wire](I2C)
     - SPI
     - LIN

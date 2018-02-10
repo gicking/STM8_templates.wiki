@@ -23,7 +23,6 @@ reference for details.
 - [Misc](Misc) Low-Level Commands
 - [Beeper](Beeper) Control
 - [Power Saving](Power-Saving) Modes
-- UART Communication (=Serial)
 - [I2C](I2C) Bus (=Wire)
 - SPI Bus
 - LIN Bus
