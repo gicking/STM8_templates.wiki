@@ -7,7 +7,7 @@
 # required modules
 import sys
 import os
-sys.path.append('../../../../STM8_templates/Tools')
+sys.path.insert(0,'../../../../STM8_templates/Tools')
 import misc
 
 # name of command index
